@@ -1,0 +1,1656 @@
+[
+  {
+    "id": "G3500-0063-S1-M1",
+    "senseId": "G3500-0063-S1",
+    "type": "MEANING",
+    "prompt": "Please write your address clearly on the envelope.",
+    "target": "address",
+    "options": [
+      "the details of where a person lives or where a place is",
+      "a successful mark in an exam, or an official ticket allowing entry",
+      "a short period of rest between periods of work or study",
+      "to go away from a place or person"
+    ],
+    "answer": 0,
+    "explanation": "Countable noun; common collocations include home address and email address."
+  },
+  {
+    "id": "G3500-0063-S1-L1",
+    "senseId": "G3500-0063-S1",
+    "type": "LISTENING",
+    "prompt": "Please write your address clearly on the envelope.",
+    "target": "address",
+    "options": [
+      "the details of where a person lives or where a place is",
+      "a successful mark in an exam, or an official ticket allowing entry",
+      "a short period of rest between periods of work or study",
+      "to go away from a place or person"
+    ],
+    "answer": 0,
+    "explanation": "Countable noun; common collocations include home address and email address.",
+    "audio": "audio/G3500-0063-S1.ogg"
+  },
+  {
+    "id": "G3500-0063-S2-M1",
+    "senseId": "G3500-0063-S2",
+    "type": "MEANING",
+    "prompt": "The mayor will address the issue at the forum.",
+    "target": "address",
+    "options": [
+      "to deal with or try to solve a problem or issue",
+      "to move past or beyond someone or something, or for time to go by",
+      "to give, award, or show something formally to other people",
+      "to separate into two or more pieces, or stop working because of damage"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; often used with problem, issue, concern, or need."
+  },
+  {
+    "id": "G3500-0063-S3-M1",
+    "senseId": "G3500-0063-S3",
+    "type": "MEANING",
+    "prompt": "She addressed the meeting for ten minutes.",
+    "target": "address",
+    "options": [
+      "to speak formally to a group of people",
+      "to move past or beyond someone or something, or for time to go by",
+      "to give, award, or show something formally to other people",
+      "to separate into two or more pieces, or stop working because of damage"
+    ],
+    "answer": 0,
+    "explanation": "Formal transitive verb; often used with meeting, audience, or conference."
+  },
+  {
+    "id": "G3500-0464-S1-M1",
+    "senseId": "G3500-0464-S1",
+    "type": "MEANING",
+    "prompt": "I borrowed a history book from the school library.",
+    "target": "book",
+    "options": [
+      "a set of printed or written pages fastened together inside a cover",
+      "an act of directing your eyes at something, or the expression on someone's face",
+      "a short period of rest between periods of work or study",
+      "the brand or manufacturer of a product such as a car"
+    ],
+    "answer": 0,
+    "explanation": "Countable noun; also used for blank notebooks or records."
+  },
+  {
+    "id": "G3500-0464-S1-L1",
+    "senseId": "G3500-0464-S1",
+    "type": "LISTENING",
+    "prompt": "I borrowed a history book from the school library.",
+    "target": "book",
+    "options": [
+      "a set of printed or written pages fastened together inside a cover",
+      "an act of directing your eyes at something, or the expression on someone's face",
+      "a short period of rest between periods of work or study",
+      "the brand or manufacturer of a product such as a car"
+    ],
+    "answer": 0,
+    "explanation": "Countable noun; also used for blank notebooks or records.",
+    "audio": "audio/G3500-0464-S1.ogg"
+  },
+  {
+    "id": "G3500-0464-S2-M1",
+    "senseId": "G3500-0464-S2",
+    "type": "MEANING",
+    "prompt": "We should book the train tickets in advance.",
+    "target": "book",
+    "options": [
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to turn your eyes toward someone or something in order to see them",
+      "to separate into two or more pieces, or stop working because of damage",
+      "to carry or take someone or something toward the place where you are"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; common patterns: book a room / ticket / flight."
+  },
+  {
+    "id": "G3500-2554-S1-M1",
+    "senseId": "G3500-2554-S1",
+    "type": "MEANING",
+    "prompt": "She gave me a present for my birthday.",
+    "target": "present",
+    "options": [
+      "something that you give to someone as a gift",
+      "a group of similar things that belong together or are used together",
+      "a successful mark in an exam, or an official ticket allowing entry",
+      "a physical force that draws objects toward something, such as gravity"
+    ],
+    "answer": 0,
+    "explanation": "Countable noun; stressed on the first syllable."
+  },
+  {
+    "id": "G3500-2554-S1-L1",
+    "senseId": "G3500-2554-S1",
+    "type": "LISTENING",
+    "prompt": "She gave me a present for my birthday.",
+    "target": "present",
+    "options": [
+      "something that you give to someone as a gift",
+      "a group of similar things that belong together or are used together",
+      "a successful mark in an exam, or an official ticket allowing entry",
+      "a physical force that draws objects toward something, such as gravity"
+    ],
+    "answer": 0,
+    "explanation": "Countable noun; stressed on the first syllable.",
+    "audio": "audio/G3500-2554-S1.ogg"
+  },
+  {
+    "id": "G3500-2554-S2-M1",
+    "senseId": "G3500-2554-S2",
+    "type": "MEANING",
+    "prompt": "We need to focus on the present situation before making a plan.",
+    "target": "present",
+    "options": [
+      "existing or happening now",
+      "to choose someone or something from a group",
+      "to move past or beyond someone or something, or for time to go by",
+      "to hold onto something and move it toward yourself using physical force"
+    ],
+    "answer": 0,
+    "explanation": "Used before a noun, e.g. the present situation."
+  },
+  {
+    "id": "G3500-2554-S3-M1",
+    "senseId": "G3500-2554-S3",
+    "type": "MEANING",
+    "prompt": "Every member was present at the meeting.",
+    "target": "present",
+    "options": [
+      "in a particular place; attending an event",
+      "to move something into a particular place or position",
+      "to choose someone or something from a group",
+      "to move past or beyond someone or something, or for time to go by"
+    ],
+    "answer": 0,
+    "explanation": "Used after a verb or noun, e.g. be present at a meeting."
+  },
+  {
+    "id": "G3500-2554-S4-M1",
+    "senseId": "G3500-2554-S4",
+    "type": "MEANING",
+    "prompt": "She was presented with an award for her volunteer work.",
+    "target": "presented",
+    "options": [
+      "to give, award, or show something formally to other people",
+      "to put something carefully in a place, or adjust a machine or goal to a desired level",
+      "to speak formally to a group of people",
+      "to choose someone or something from a group"
+    ],
+    "answer": 0,
+    "explanation": "Verb stress is on the second syllable (/prɪˈzent/); pattern: present someone with something."
+  },
+  {
+    "id": "G3500-3322-S1-M1",
+    "senseId": "G3500-3322-S1",
+    "type": "MEANING",
+    "prompt": "Would you mind taking Susie home after school?",
+    "target": "taking",
+    "options": [
+      "to carry, move, or bring someone or something from one place to another",
+      "to create, build, or produce something",
+      "to move something into a particular place or position",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; contrast with bring (toward the speaker)."
+  },
+  {
+    "id": "G3500-3322-S2-M1",
+    "senseId": "G3500-3322-S2",
+    "type": "MEANING",
+    "prompt": "It takes about twenty minutes to walk to the station.",
+    "target": "take",
+    "options": [
+      "to need a certain amount of time, effort, or money",
+      "to create, build, or produce something",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+      "to send an object through the air using a quick movement of your arm and hand"
+    ],
+    "answer": 0,
+    "explanation": "Common pattern: It takes (someone) time to do something."
+  },
+  {
+    "id": "G3500-3322-S3-M1",
+    "senseId": "G3500-3322-S3",
+    "type": "MEANING",
+    "prompt": "I usually take the subway to work on rainy days.",
+    "target": "take",
+    "options": [
+      "to use a form of public transport to travel somewhere",
+      "to create, build, or produce something",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+      "to send an object through the air using a quick movement of your arm and hand"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: take a bus / train / taxi / subway."
+  },
+  {
+    "id": "G3500-3322-S4-M1",
+    "senseId": "G3500-3322-S4",
+    "type": "MEANING",
+    "prompt": "Remember to take this medicine twice a day after meals.",
+    "target": "take",
+    "options": [
+      "to swallow medicine or participate in an exam or class",
+      "to create, build, or produce something",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+      "to send an object through the air using a quick movement of your arm and hand"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: take medicine, take an exam, take a course."
+  },
+  {
+    "id": "G3500-1493-S1-M1",
+    "senseId": "G3500-1493-S1",
+    "type": "MEANING",
+    "prompt": "We need to get help quickly!",
+    "target": "get",
+    "options": [
+      "to receive, obtain, or buy something",
+      "to put something carefully in a place, or adjust a machine or goal to a desired level",
+      "to hand, offer, or provide something to someone",
+      "to move or travel from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; very common in everyday speech."
+  },
+  {
+    "id": "G3500-1493-S1-L1",
+    "senseId": "G3500-1493-S1",
+    "type": "LISTENING",
+    "prompt": "We need to get help quickly!",
+    "target": "get",
+    "options": [
+      "to receive, obtain, or buy something",
+      "to put something carefully in a place, or adjust a machine or goal to a desired level",
+      "to hand, offer, or provide something to someone",
+      "to move or travel from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; very common in everyday speech.",
+    "audio": "audio/G3500-1493-S1.ogg"
+  },
+  {
+    "id": "G3500-1493-S2-M1",
+    "senseId": "G3500-1493-S2",
+    "type": "MEANING",
+    "prompt": "It gets dark much earlier in winter.",
+    "target": "get",
+    "options": [
+      "to change and become a particular state or condition",
+      "to put something carefully in a place, or adjust a machine or goal to a desired level",
+      "to cause someone or something to be in a particular condition or situation",
+      "to hand, offer, or provide something to someone"
+    ],
+    "answer": 0,
+    "explanation": "Linking verb followed by an adjective, e.g. get dark, get tired."
+  },
+  {
+    "id": "G3500-1493-S3-M1",
+    "senseId": "G3500-1493-S3",
+    "type": "MEANING",
+    "prompt": "Text me as soon as you get to the airport.",
+    "target": "get",
+    "options": [
+      "to arrive at or reach a place",
+      "to put something carefully in a place, or adjust a machine or goal to a desired level",
+      "to move toward the speaker or arrive at a place",
+      "to hand, offer, or provide something to someone"
+    ],
+    "answer": 0,
+    "explanation": "Often followed by to + place, or directly by home / here / there."
+  },
+  {
+    "id": "G3500-1993-S1-M1",
+    "senseId": "G3500-1993-S1",
+    "type": "MEANING",
+    "prompt": "I am going to show you how to make a box for your tools.",
+    "target": "make",
+    "options": [
+      "to create, build, or produce something",
+      "to carry, move, or bring someone or something from one place to another",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; used for physical objects, meals, plans, or decisions."
+  },
+  {
+    "id": "G3500-1993-S2-M1",
+    "senseId": "G3500-1993-S2",
+    "type": "MEANING",
+    "prompt": "The good news made everyone in the room smile.",
+    "target": "made",
+    "options": [
+      "to cause someone or something to feel, become, or do something",
+      "to carry, move, or bring someone or something from one place to another",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle"
+    ],
+    "answer": 0,
+    "explanation": "Causative verb; patterns: make someone + adj. / make someone + bare infinitive."
+  },
+  {
+    "id": "G3500-1993-S3-M1",
+    "senseId": "G3500-1993-S3",
+    "type": "MEANING",
+    "prompt": "Do you know what make of bicycle she bought?",
+    "target": "make",
+    "options": [
+      "the brand or manufacturer of a product such as a car",
+      "to carry, move, or bring someone or something from one place to another",
+      "a set of printed or written pages fastened together inside a cover",
+      "a chance or duty to do something one after another in a group"
+    ],
+    "answer": 0,
+    "explanation": "Countable noun; often in the question What make of car is it?"
+  },
+  {
+    "id": "G3500-2625-S1-M1",
+    "senseId": "G3500-2625-S1",
+    "type": "MEANING",
+    "prompt": "He put the coffee on the table.",
+    "target": "put",
+    "options": [
+      "to move something into a particular place or position",
+      "to divide, open, or shape something using a sharp tool such as a knife or scissors",
+      "to hold onto something and move it toward yourself using physical force",
+      "in a particular place; attending an event"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; usually needs a location phrase (on, in, under, etc.)."
+  },
+  {
+    "id": "G3500-2625-S2-M1",
+    "senseId": "G3500-2625-S2",
+    "type": "MEANING",
+    "prompt": "Driving too fast can put everyone on the road in danger.",
+    "target": "put",
+    "options": [
+      "to cause someone or something to be in a particular condition or situation",
+      "to divide, open, or shape something using a sharp tool such as a knife or scissors",
+      "to hold onto something and move it toward yourself using physical force",
+      "to change and become a particular state or condition"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: put someone in danger, put an idea into practice."
+  },
+  {
+    "id": "G3500-2625-S3-M1",
+    "senseId": "G3500-2625-S3",
+    "type": "MEANING",
+    "prompt": "To put it simply, we need more practice before the match.",
+    "target": "put",
+    "options": [
+      "to express an idea or feeling in a particular way with words",
+      "to divide, open, or shape something using a sharp tool such as a knife or scissors",
+      "to hold onto something and move it toward yourself using physical force",
+      "to cause a particular result, feeling, or situation to happen"
+    ],
+    "answer": 0,
+    "explanation": "Common expressions: to put it simply, well put."
+  },
+  {
+    "id": "G3500-3532-S1-M1",
+    "senseId": "G3500-3532-S1",
+    "type": "MEANING",
+    "prompt": "Ricky turned and walked away.",
+    "target": "turn",
+    "options": [
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+      "to move quickly on foot so that both feet leave the ground at each step",
+      "to carry, move, or bring someone or something from one place to another",
+      "to send an object through the air using a quick movement of your arm and hand"
+    ],
+    "answer": 0,
+    "explanation": "Both transitive and intransitive, e.g. turn left, turn the key."
+  },
+  {
+    "id": "G3500-3532-S2-M1",
+    "senseId": "G3500-3532-S2",
+    "type": "MEANING",
+    "prompt": "The leaves turn bright yellow every autumn.",
+    "target": "turn",
+    "options": [
+      "to change into a different state, color, or age",
+      "to move quickly on foot so that both feet leave the ground at each step",
+      "to change and become a particular state or condition",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Linking verb followed by an adjective or age, e.g. turn red, turn eighteen."
+  },
+  {
+    "id": "G3500-3532-S3-M1",
+    "senseId": "G3500-3532-S3",
+    "type": "MEANING",
+    "prompt": "It is your turn to clean the blackboard today.",
+    "target": "turn",
+    "options": [
+      "a chance or duty to do something one after another in a group",
+      "a job or tasks that require physical or mental effort",
+      "a set of printed or written pages fastened together inside a cover",
+      "the brand or manufacturer of a product such as a car"
+    ],
+    "answer": 0,
+    "explanation": "Common expressions: take turns, wait your turn, it's your turn."
+  },
+  {
+    "id": "G3500-1499-S1-M1",
+    "senseId": "G3500-1499-S1",
+    "type": "MEANING",
+    "prompt": "Researchers were given a grant to continue their work.",
+    "target": "give",
+    "options": [
+      "to hand, offer, or provide something to someone",
+      "to go away from a place or person",
+      "to receive, obtain, or buy something",
+      "to move or travel from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Often takes two objects: give someone something / give something to someone."
+  },
+  {
+    "id": "G3500-1499-S1-L1",
+    "senseId": "G3500-1499-S1",
+    "type": "LISTENING",
+    "prompt": "Researchers were given a grant to continue their work.",
+    "target": "give",
+    "options": [
+      "to hand, offer, or provide something to someone",
+      "to go away from a place or person",
+      "to receive, obtain, or buy something",
+      "to move or travel from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Often takes two objects: give someone something / give something to someone.",
+    "audio": "audio/G3500-1499-S1.ogg"
+  },
+  {
+    "id": "G3500-1499-S2-M1",
+    "senseId": "G3500-1499-S2",
+    "type": "MEANING",
+    "prompt": "The professor will give a lecture on space exploration tomorrow.",
+    "target": "give",
+    "options": [
+      "to perform an action, speech, or expression",
+      "to go away from a place or person",
+      "to receive, obtain, or buy something",
+      "to move or travel from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Used with nouns like a speech, a lecture, a smile, a shrug."
+  },
+  {
+    "id": "G3500-0502-S1-M1",
+    "senseId": "G3500-0502-S1",
+    "type": "MEANING",
+    "prompt": "Be careful not to break the glass bowl.",
+    "target": "break",
+    "options": [
+      "to separate into two or more pieces, or stop working because of damage",
+      "to carry or take someone or something toward the place where you are",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to be upright on your feet rather than sitting or lying down"
+    ],
+    "answer": 0,
+    "explanation": "Both transitive and intransitive, e.g. break a window, the glass broke."
+  },
+  {
+    "id": "G3500-0502-S2-M1",
+    "senseId": "G3500-0502-S2",
+    "type": "MEANING",
+    "prompt": "We need to break the cycle of poverty and crime in the inner cities.",
+    "target": "break",
+    "options": [
+      "to fail to obey a rule, law, or promise, or to end a repeated pattern",
+      "to carry or take someone or something toward the place where you are",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to be upright on your feet rather than sitting or lying down"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: break the law, break a promise, break the cycle."
+  },
+  {
+    "id": "G3500-0502-S3-M1",
+    "senseId": "G3500-0502-S3",
+    "type": "MEANING",
+    "prompt": "Let us take a ten-minute break and grab some water.",
+    "target": "break",
+    "options": [
+      "a short period of rest between periods of work or study",
+      "a set of printed or written pages fastened together inside a cover",
+      "a game or competition that finishes with both sides having the same score",
+      "a clear opinion or public attitude on an issue, or a small stall/booth for selling goods"
+    ],
+    "answer": 0,
+    "explanation": "Countable noun; common collocations: take a break, lunch break."
+  },
+  {
+    "id": "G3500-0768-S1-M1",
+    "senseId": "G3500-0768-S1",
+    "type": "MEANING",
+    "prompt": "Let me know when they come.",
+    "target": "come",
+    "options": [
+      "to move toward the speaker or arrive at a place",
+      "to shout or speak loudly to get someone's attention",
+      "to arrive at or reach a place",
+      "to divide, open, or shape something using a sharp tool such as a knife or scissors"
+    ],
+    "answer": 0,
+    "explanation": "Intransitive verb; contrast with go (away from the speaker)."
+  },
+  {
+    "id": "G3500-0768-S1-L1",
+    "senseId": "G3500-0768-S1",
+    "type": "LISTENING",
+    "prompt": "Let me know when they come.",
+    "target": "come",
+    "options": [
+      "to move toward the speaker or arrive at a place",
+      "to shout or speak loudly to get someone's attention",
+      "to arrive at or reach a place",
+      "to divide, open, or shape something using a sharp tool such as a knife or scissors"
+    ],
+    "answer": 0,
+    "explanation": "Intransitive verb; contrast with go (away from the speaker).",
+    "audio": "audio/G3500-0768-S1.ogg"
+  },
+  {
+    "id": "G3500-0768-S2-M1",
+    "senseId": "G3500-0768-S2",
+    "type": "MEANING",
+    "prompt": "Most of the city's drinking water comes from mountain rivers.",
+    "target": "come",
+    "options": [
+      "to happen, appear, or originate from a particular place or source",
+      "to shout or speak loudly to get someone's attention",
+      "in a particular place; attending an event",
+      "to divide, open, or shape something using a sharp tool such as a knife or scissors"
+    ],
+    "answer": 0,
+    "explanation": "Common pattern: come from + place/source."
+  },
+  {
+    "id": "G3500-0517-S1-M1",
+    "senseId": "G3500-0517-S1",
+    "type": "MEANING",
+    "prompt": "Did you bring an umbrella with you today?",
+    "target": "bring",
+    "options": [
+      "to carry or take someone or something toward the place where you are",
+      "to separate into two or more pieces, or stop working because of damage",
+      "to let something remain in a place or condition, or forget to take it with you",
+      "to arrange to have a seat, room, or ticket before you use it"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; pattern: bring someone something / bring something to someone."
+  },
+  {
+    "id": "G3500-0517-S1-L1",
+    "senseId": "G3500-0517-S1",
+    "type": "LISTENING",
+    "prompt": "Did you bring an umbrella with you today?",
+    "target": "bring",
+    "options": [
+      "to carry or take someone or something toward the place where you are",
+      "to separate into two or more pieces, or stop working because of damage",
+      "to let something remain in a place or condition, or forget to take it with you",
+      "to arrange to have a seat, room, or ticket before you use it"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; pattern: bring someone something / bring something to someone.",
+    "audio": "audio/G3500-0517-S1.ogg"
+  },
+  {
+    "id": "G3500-0517-S2-M1",
+    "senseId": "G3500-0517-S2",
+    "type": "MEANING",
+    "prompt": "The new railway brought rapid growth to the small town.",
+    "target": "brought",
+    "options": [
+      "to cause a particular result, feeling, or situation to happen",
+      "to separate into two or more pieces, or stop working because of damage",
+      "to cause someone or something to be in a particular condition or situation",
+      "to arrange to have a seat, room, or ticket before you use it"
+    ],
+    "answer": 0,
+    "explanation": "Often used with abstract nouns like change, joy, relief, or peace."
+  },
+  {
+    "id": "G3500-0570-S1-M1",
+    "senseId": "G3500-0570-S1",
+    "type": "MEANING",
+    "prompt": "I heard someone calling in the distance.",
+    "target": "call",
+    "options": [
+      "to shout or speak loudly to get someone's attention",
+      "to drop down toward the ground suddenly or by accident",
+      "to move toward the speaker or arrive at a place",
+      "to divide, open, or shape something using a sharp tool such as a knife or scissors"
+    ],
+    "answer": 0,
+    "explanation": "Often used with out (call out) or a person's name."
+  },
+  {
+    "id": "G3500-0570-S1-L1",
+    "senseId": "G3500-0570-S1",
+    "type": "LISTENING",
+    "prompt": "I heard someone calling in the distance.",
+    "target": "call",
+    "options": [
+      "to shout or speak loudly to get someone's attention",
+      "to drop down toward the ground suddenly or by accident",
+      "to move toward the speaker or arrive at a place",
+      "to divide, open, or shape something using a sharp tool such as a knife or scissors"
+    ],
+    "answer": 0,
+    "explanation": "Often used with out (call out) or a person's name.",
+    "audio": "audio/G3500-0570-S1.ogg"
+  },
+  {
+    "id": "G3500-0570-S2-M1",
+    "senseId": "G3500-0570-S2",
+    "type": "MEANING",
+    "prompt": "Most of his friends call him Sam.",
+    "target": "call",
+    "options": [
+      "to give someone or something a particular name or description",
+      "to drop down toward the ground suddenly or by accident",
+      "to move toward the speaker or arrive at a place",
+      "to divide, open, or shape something using a sharp tool such as a knife or scissors"
+    ],
+    "answer": 0,
+    "explanation": "Pattern: call someone/something + noun, or be called + name."
+  },
+  {
+    "id": "G3500-0570-S3-M1",
+    "senseId": "G3500-0570-S3",
+    "type": "MEANING",
+    "prompt": "I missed your call because my phone was on silent.",
+    "target": "call",
+    "options": [
+      "the act of speaking to someone by telephone, or a loud cry",
+      "the season between summer and winter (mainly US English)",
+      "an injury in the skin made by something sharp",
+      "a set of printed or written pages fastened together inside a cover"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: make a phone call, give someone a call."
+  },
+  {
+    "id": "G3500-0928-S1-M1",
+    "senseId": "G3500-0928-S1",
+    "type": "MEANING",
+    "prompt": "Do you want me to cut the cake into eight slices?",
+    "target": "cut",
+    "options": [
+      "to divide, open, or shape something using a sharp tool such as a knife or scissors",
+      "to move something into a particular place or position",
+      "to move toward the speaker or arrive at a place",
+      "to shout or speak loudly to get someone's attention"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; irregular forms stay identical (cut - cut - cut)."
+  },
+  {
+    "id": "G3500-0928-S2-M1",
+    "senseId": "G3500-0928-S2",
+    "type": "MEANING",
+    "prompt": "Wash the cut with clean water before putting on a bandage.",
+    "target": "cut",
+    "options": [
+      "an injury in the skin made by something sharp",
+      "to move something into a particular place or position",
+      "the act of speaking to someone by telephone, or a loud cry",
+      "the money that someone regularly earns for doing a job"
+    ],
+    "answer": 0,
+    "explanation": "Countable noun; e.g. a deep cut on one's finger."
+  },
+  {
+    "id": "G3500-0928-S3-M1",
+    "senseId": "G3500-0928-S3",
+    "type": "MEANING",
+    "prompt": "There will be budget cuts across all departments of the company.",
+    "target": "cut",
+    "options": [
+      "a reduction in the amount, size, or cost of something",
+      "to move something into a particular place or position",
+      "the act of speaking to someone by telephone, or a loud cry",
+      "the money that someone regularly earns for doing a job"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: budget cuts, price cuts, tax cuts."
+  },
+  {
+    "id": "G3500-1663-S1-M1",
+    "senseId": "G3500-1663-S1",
+    "type": "MEANING",
+    "prompt": "She was holding a large box when she walked in.",
+    "target": "hold",
+    "options": [
+      "to carry, grip, or keep something in your hands or arms",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to move toward the speaker or arrive at a place",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; e.g. hold hands, hold a box."
+  },
+  {
+    "id": "G3500-1663-S2-M1",
+    "senseId": "G3500-1663-S2",
+    "type": "MEANING",
+    "prompt": "The school will hold its annual sports meeting next month.",
+    "target": "hold",
+    "options": [
+      "to organize and carry out an event such as a meeting or competition",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to move toward the speaker or arrive at a place",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Often used in the passive voice: The meeting will be held on Friday."
+  },
+  {
+    "id": "G3500-1663-S3-M1",
+    "senseId": "G3500-1663-S3",
+    "type": "MEANING",
+    "prompt": "The auditorium can hold five hundred guests.",
+    "target": "hold",
+    "options": [
+      "to have enough space inside to contain a certain number or amount",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to move toward the speaker or arrive at a place",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Used for rooms, halls, vehicles, or containers."
+  },
+  {
+    "id": "G3500-1663-S4-M1",
+    "senseId": "G3500-1663-S4",
+    "type": "MEANING",
+    "prompt": "Many experts hold the view that early reading builds strong language skills.",
+    "target": "hold",
+    "options": [
+      "to believe an opinion firmly, or to remain true and valid",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to move toward the speaker or arrive at a place",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Common expressions: hold the view that..., this rule still holds."
+  },
+  {
+    "id": "G3500-1840-S1-M1",
+    "senseId": "G3500-1840-S1",
+    "type": "MEANING",
+    "prompt": "The loud traffic outside kept him awake all night.",
+    "target": "kept",
+    "options": [
+      "to stay in a particular state, or cause someone or something to remain in that state",
+      "to receive, obtain, or buy something",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Patterns: keep calm, keep someone awake, keep + -ing (continue doing)."
+  },
+  {
+    "id": "G3500-1840-S2-M1",
+    "senseId": "G3500-1840-S2",
+    "type": "MEANING",
+    "prompt": "Please keep your receipt in case you need to return the shoes.",
+    "target": "keep",
+    "options": [
+      "to continue to have, store, or hold onto something without throwing it away",
+      "to receive, obtain, or buy something",
+      "to hold onto something and move it toward yourself using physical force",
+      "to arrange to have a seat, room, or ticket before you use it"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: keep a diary, keep a receipt, keep a secret."
+  },
+  {
+    "id": "G3500-1840-S3-M1",
+    "senseId": "G3500-1840-S3",
+    "type": "MEANING",
+    "prompt": "Patients should call ahead if they cannot keep their appointments.",
+    "target": "keep",
+    "options": [
+      "to do what you promised to do, or to own and care for animals",
+      "to receive, obtain, or buy something",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: keep an appointment, keep a promise, keep a pet."
+  },
+  {
+    "id": "G3500-3179-S1-M1",
+    "senseId": "G3500-3179-S1",
+    "type": "MEANING",
+    "prompt": "It looks like we will have to stand because there are no seats left.",
+    "target": "stand",
+    "options": [
+      "to be upright on your feet rather than sitting or lying down",
+      "to carry, move, or bring someone or something from one place to another",
+      "to put something carefully in a place, or adjust a machine or goal to a desired level",
+      "to separate into two or more pieces, or stop working because of damage"
+    ],
+    "answer": 0,
+    "explanation": "Intransitive verb; also used for buildings located somewhere."
+  },
+  {
+    "id": "G3500-3179-S2-M1",
+    "senseId": "G3500-3179-S2",
+    "type": "MEANING",
+    "prompt": "I cannot stand waiting in long lines in the summer heat.",
+    "target": "stand",
+    "options": [
+      "to accept or bear an unpleasant situation, pain, or behavior",
+      "to carry, move, or bring someone or something from one place to another",
+      "to put something carefully in a place, or adjust a machine or goal to a desired level",
+      "to separate into two or more pieces, or stop working because of damage"
+    ],
+    "answer": 0,
+    "explanation": "Usually used in negatives or questions with can/could: can't stand doing something."
+  },
+  {
+    "id": "G3500-3179-S3-M1",
+    "senseId": "G3500-3179-S3",
+    "type": "MEANING",
+    "prompt": "We bought fresh peaches from a roadside fruit stand.",
+    "target": "stand",
+    "options": [
+      "a clear opinion or public attitude on an issue, or a small stall/booth for selling goods",
+      "a period of officially allowed time away from work or duty",
+      "a group of similar things that belong together or are used together",
+      "a short period of rest between periods of work or study"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: take a firm stand, a fruit stand, a newsstand."
+  },
+  {
+    "id": "G3500-2442-S1-M1",
+    "senseId": "G3500-2442-S1",
+    "type": "MEANING",
+    "prompt": "Students have to pick three courses from a list of fifteen.",
+    "target": "pick",
+    "options": [
+      "to choose someone or something from a group",
+      "to move past or beyond someone or something, or for time to go by",
+      "to hold onto something and move it toward yourself using physical force",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; common pattern: pick something from a list."
+  },
+  {
+    "id": "G3500-2442-S1-L1",
+    "senseId": "G3500-2442-S1",
+    "type": "LISTENING",
+    "prompt": "Students have to pick three courses from a list of fifteen.",
+    "target": "pick",
+    "options": [
+      "to choose someone or something from a group",
+      "to move past or beyond someone or something, or for time to go by",
+      "to hold onto something and move it toward yourself using physical force",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; common pattern: pick something from a list.",
+    "audio": "audio/G3500-2442-S1.ogg"
+  },
+  {
+    "id": "G3500-2442-S2-M1",
+    "senseId": "G3500-2442-S2",
+    "type": "MEANING",
+    "prompt": "We spent Saturday morning picking strawberries on the farm.",
+    "target": "pick",
+    "options": [
+      "to remove flowers, fruit, or leaves from a plant with your fingers",
+      "to move past or beyond someone or something, or for time to go by",
+      "to hold onto something and move it toward yourself using physical force",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: pick apples, pick flowers, pick tea leaves."
+  },
+  {
+    "id": "G3500-2442-S3-M1",
+    "senseId": "G3500-2442-S3",
+    "type": "MEANING",
+    "prompt": "She began to pick a tune on the guitar.",
+    "target": "pick",
+    "options": [
+      "to pluck the strings of a musical instrument, open a lock without a key, or deliberately find fault",
+      "to move past or beyond someone or something, or for time to go by",
+      "to hold onto something and move it toward yourself using physical force",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: pick a guitar, pick a lock, pick a fight."
+  },
+  {
+    "id": "G3500-3792-S1-M1",
+    "senseId": "G3500-3792-S1",
+    "type": "MEANING",
+    "prompt": "There is not a lot of work at this time of the year.",
+    "target": "work",
+    "options": [
+      "a job or tasks that require physical or mental effort",
+      "a set of printed or written pages fastened together inside a cover",
+      "an act of directing your eyes at something, or the expression on someone's face",
+      "the brand or manufacturer of a product such as a car"
+    ],
+    "answer": 0,
+    "explanation": "Uncountable noun in this sense; do not say 'a work' for a job."
+  },
+  {
+    "id": "G3500-3792-S1-L1",
+    "senseId": "G3500-3792-S1",
+    "type": "LISTENING",
+    "prompt": "There is not a lot of work at this time of the year.",
+    "target": "work",
+    "options": [
+      "a job or tasks that require physical or mental effort",
+      "a set of printed or written pages fastened together inside a cover",
+      "an act of directing your eyes at something, or the expression on someone's face",
+      "the brand or manufacturer of a product such as a car"
+    ],
+    "answer": 0,
+    "explanation": "Uncountable noun in this sense; do not say 'a work' for a job.",
+    "audio": "audio/G3500-3792-S1.ogg"
+  },
+  {
+    "id": "G3500-3792-S2-M1",
+    "senseId": "G3500-3792-S2",
+    "type": "MEANING",
+    "prompt": "My sister works as a software engineer in Shenzhen.",
+    "target": "work",
+    "options": [
+      "to do a job for pay, or to make effort to achieve a goal",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to turn your eyes toward someone or something in order to see them",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Intransitive verb; common patterns: work as a teacher, work on a project."
+  },
+  {
+    "id": "G3500-3792-S3-M1",
+    "senseId": "G3500-3792-S3",
+    "type": "MEANING",
+    "prompt": "This simple trick really seems to work.",
+    "target": "work",
+    "options": [
+      "to operate properly, or to have the desired effect and succeed",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to turn your eyes toward someone or something in order to see them",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Used for machines, plans, medicine, or methods."
+  },
+  {
+    "id": "G3500-3792-S4-M1",
+    "senseId": "G3500-3792-S4",
+    "type": "MEANING",
+    "prompt": "The gallery displayed several famous works of modern sculpture.",
+    "target": "work",
+    "options": [
+      "a piece of art, music, or literature created by an artist or writer, or an industrial factory (plural form)",
+      "a set of printed or written pages fastened together inside a cover",
+      "an act of directing your eyes at something, or the expression on someone's face",
+      "the brand or manufacturer of a product such as a car"
+    ],
+    "answer": 0,
+    "explanation": "Countable for artworks (a work of art); works for a factory (a steelworks)."
+  },
+  {
+    "id": "G3500-1509-S1-M1",
+    "senseId": "G3500-1509-S1",
+    "type": "MEANING",
+    "prompt": "We plan to go to the science museum this Sunday.",
+    "target": "go",
+    "options": [
+      "to move or travel from one place to another",
+      "to receive, obtain, or buy something",
+      "to move something into a particular place or position",
+      "to hand, offer, or provide something to someone"
+    ],
+    "answer": 0,
+    "explanation": "Intransitive verb; also used for roads or paths leading somewhere."
+  },
+  {
+    "id": "G3500-1509-S1-L1",
+    "senseId": "G3500-1509-S1",
+    "type": "LISTENING",
+    "prompt": "We plan to go to the science museum this Sunday.",
+    "target": "go",
+    "options": [
+      "to move or travel from one place to another",
+      "to receive, obtain, or buy something",
+      "to move something into a particular place or position",
+      "to hand, offer, or provide something to someone"
+    ],
+    "answer": 0,
+    "explanation": "Intransitive verb; also used for roads or paths leading somewhere.",
+    "audio": "audio/G3500-1509-S1.ogg"
+  },
+  {
+    "id": "G3500-1509-S2-M1",
+    "senseId": "G3500-1509-S2",
+    "type": "MEANING",
+    "prompt": "Milk will go bad quickly if you leave it outside the fridge.",
+    "target": "go",
+    "options": [
+      "to change into a usually worse or sudden state",
+      "to receive, obtain, or buy something",
+      "to hand, offer, or provide something to someone",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Linking verb; common collocations: go bad, go wrong, go blind, go silent."
+  },
+  {
+    "id": "G3500-1509-S3-M1",
+    "senseId": "G3500-1509-S3",
+    "type": "MEANING",
+    "prompt": "I have never tried pottery before, but I would love to have a go.",
+    "target": "go",
+    "options": [
+      "an attempt or a turn to do something",
+      "an injury in the skin made by something sharp",
+      "the money that someone regularly earns for doing a job",
+      "a group of similar things that belong together or are used together"
+    ],
+    "answer": 0,
+    "explanation": "Informal; common expression: have a go at something."
+  },
+  {
+    "id": "G3500-2379-S1-M1",
+    "senseId": "G3500-2379-S1",
+    "type": "MEANING",
+    "prompt": "The crowd parted to let the truck pass.",
+    "target": "pass",
+    "options": [
+      "to move past or beyond someone or something, or for time to go by",
+      "to give money in exchange for goods, services, or work done",
+      "to choose someone or something from a group",
+      "to hold onto something and move it toward yourself using physical force"
+    ],
+    "answer": 0,
+    "explanation": "Both transitive and intransitive, e.g. pass a shop, three years passed."
+  },
+  {
+    "id": "G3500-2379-S1-L1",
+    "senseId": "G3500-2379-S1",
+    "type": "LISTENING",
+    "prompt": "The crowd parted to let the truck pass.",
+    "target": "pass",
+    "options": [
+      "to move past or beyond someone or something, or for time to go by",
+      "to give money in exchange for goods, services, or work done",
+      "to choose someone or something from a group",
+      "to hold onto something and move it toward yourself using physical force"
+    ],
+    "answer": 0,
+    "explanation": "Both transitive and intransitive, e.g. pass a shop, three years passed.",
+    "audio": "audio/G3500-2379-S1.ogg"
+  },
+  {
+    "id": "G3500-2379-S2-M1",
+    "senseId": "G3500-2379-S2",
+    "type": "MEANING",
+    "prompt": "Could you pass me the dictionary on the top shelf?",
+    "target": "pass",
+    "options": [
+      "to hand something to another person, or to succeed in an exam or test",
+      "to give money in exchange for goods, services, or work done",
+      "to choose someone or something from a group",
+      "to hold onto something and move it toward yourself using physical force"
+    ],
+    "answer": 0,
+    "explanation": "Common patterns: pass me the salt, pass the driving test."
+  },
+  {
+    "id": "G3500-2379-S3-M1",
+    "senseId": "G3500-2379-S3",
+    "type": "MEANING",
+    "prompt": "You will need at least three passes to get onto the course.",
+    "target": "pass",
+    "options": [
+      "a successful mark in an exam, or an official ticket allowing entry",
+      "the money that someone regularly earns for doing a job",
+      "a physical force that draws objects toward something, such as gravity",
+      "something that you give to someone as a gift"
+    ],
+    "answer": 0,
+    "explanation": "Countable noun; e.g. a boarding pass, a bus pass."
+  },
+  {
+    "id": "G3500-2610-S1-M1",
+    "senseId": "G3500-2610-S1",
+    "type": "MEANING",
+    "prompt": "Please pull the heavy door toward you to open it.",
+    "target": "pull",
+    "options": [
+      "to hold onto something and move it toward yourself using physical force",
+      "to shout or speak loudly to get someone's attention",
+      "to continue to have, store, or hold onto something without throwing it away",
+      "to choose someone or something from a group"
+    ],
+    "answer": 0,
+    "explanation": "Opposite of push; e.g. pull the door open, pull a suitcase."
+  },
+  {
+    "id": "G3500-2610-S1-L1",
+    "senseId": "G3500-2610-S1",
+    "type": "LISTENING",
+    "prompt": "Please pull the heavy door toward you to open it.",
+    "target": "pull",
+    "options": [
+      "to hold onto something and move it toward yourself using physical force",
+      "to shout or speak loudly to get someone's attention",
+      "to continue to have, store, or hold onto something without throwing it away",
+      "to choose someone or something from a group"
+    ],
+    "answer": 0,
+    "explanation": "Opposite of push; e.g. pull the door open, pull a suitcase.",
+    "audio": "audio/G3500-2610-S1.ogg"
+  },
+  {
+    "id": "G3500-2610-S2-M1",
+    "senseId": "G3500-2610-S2",
+    "type": "MEANING",
+    "prompt": "Ocean tides are largely caused by the pull of the moon.",
+    "target": "pull",
+    "options": [
+      "a physical force that draws objects toward something, such as gravity",
+      "the act of speaking to someone by telephone, or a loud cry",
+      "the season between summer and winter (mainly US English)",
+      "a successful mark in an exam, or an official ticket allowing entry"
+    ],
+    "answer": 0,
+    "explanation": "Common collocation: the pull of gravity."
+  },
+  {
+    "id": "G3500-3424-S1-M1",
+    "senseId": "G3500-3424-S1",
+    "type": "MEANING",
+    "prompt": "He threw the ball across the yard to his brother.",
+    "target": "threw",
+    "options": [
+      "to send an object through the air using a quick movement of your arm and hand",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+      "to carry, move, or bring someone or something from one place to another",
+      "to separate into two or more pieces, or stop working because of damage"
+    ],
+    "answer": 0,
+    "explanation": "Pattern: throw something to someone (to catch) vs throw something at someone (to hit)."
+  },
+  {
+    "id": "G3500-3424-S1-L1",
+    "senseId": "G3500-3424-S1",
+    "type": "LISTENING",
+    "prompt": "He threw the ball across the yard to his brother.",
+    "target": "threw",
+    "options": [
+      "to send an object through the air using a quick movement of your arm and hand",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+      "to carry, move, or bring someone or something from one place to another",
+      "to separate into two or more pieces, or stop working because of damage"
+    ],
+    "answer": 0,
+    "explanation": "Pattern: throw something to someone (to catch) vs throw something at someone (to hit).",
+    "audio": "audio/G3500-3424-S1.ogg"
+  },
+  {
+    "id": "G3500-3424-S2-M1",
+    "senseId": "G3500-3424-S2",
+    "type": "MEANING",
+    "prompt": "The bus stopped suddenly and we were all thrown forward.",
+    "target": "thrown",
+    "options": [
+      "to move someone or something suddenly and with force",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+      "to hold onto something and move it toward yourself using physical force",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Often used in the passive voice for sudden vehicle stops or accidents."
+  },
+  {
+    "id": "G3500-2392-S1-M1",
+    "senseId": "G3500-2392-S1",
+    "type": "MEANING",
+    "prompt": "How would you like to pay for your groceries?",
+    "target": "pay",
+    "options": [
+      "to give money in exchange for goods, services, or work done",
+      "to move past or beyond someone or something, or for time to go by",
+      "to move something into a particular place or position",
+      "to choose someone or something from a group"
+    ],
+    "answer": 0,
+    "explanation": "Patterns: pay for something, pay someone for something, pay by card."
+  },
+  {
+    "id": "G3500-2392-S1-L1",
+    "senseId": "G3500-2392-S1",
+    "type": "LISTENING",
+    "prompt": "How would you like to pay for your groceries?",
+    "target": "pay",
+    "options": [
+      "to give money in exchange for goods, services, or work done",
+      "to move past or beyond someone or something, or for time to go by",
+      "to move something into a particular place or position",
+      "to choose someone or something from a group"
+    ],
+    "answer": 0,
+    "explanation": "Patterns: pay for something, pay someone for something, pay by card.",
+    "audio": "audio/G3500-2392-S1.ogg"
+  },
+  {
+    "id": "G3500-2392-S2-M1",
+    "senseId": "G3500-2392-S2",
+    "type": "MEANING",
+    "prompt": "Workers asked for better working conditions and fair pay.",
+    "target": "pay",
+    "options": [
+      "the money that someone regularly earns for doing a job",
+      "a successful mark in an exam, or an official ticket allowing entry",
+      "a physical force that draws objects toward something, such as gravity",
+      "something that you give to someone as a gift"
+    ],
+    "answer": 0,
+    "explanation": "Uncountable noun; common collocations: equal pay, a pay rise, low pay."
+  },
+  {
+    "id": "G3500-2392-S3-M1",
+    "senseId": "G3500-2392-S3",
+    "type": "MEANING",
+    "prompt": "Please pay close attention to the safety instructions.",
+    "target": "pay",
+    "options": [
+      "to give attention, respect, or a visit to someone or something",
+      "to move past or beyond someone or something, or for time to go by",
+      "to move something into a particular place or position",
+      "to choose someone or something from a group"
+    ],
+    "answer": 0,
+    "explanation": "Fixed collocations: pay attention to, pay a visit to, pay respect to."
+  },
+  {
+    "id": "G3500-1905-S1-M1",
+    "senseId": "G3500-1905-S1",
+    "type": "MEANING",
+    "prompt": "My baby gets upset whenever I leave the room.",
+    "target": "leave",
+    "options": [
+      "to go away from a place or person",
+      "to hand, offer, or provide something to someone",
+      "the details of where a person lives or where a place is",
+      "to turn your eyes toward someone or something in order to see them"
+    ],
+    "answer": 0,
+    "explanation": "Pattern: leave a place (depart from) vs leave for a place (head toward)."
+  },
+  {
+    "id": "G3500-1905-S2-M1",
+    "senseId": "G3500-1905-S2",
+    "type": "MEANING",
+    "prompt": "Someone left the classroom lights on after the evening study session.",
+    "target": "left",
+    "options": [
+      "to let something remain in a place or condition, or forget to take it with you",
+      "to hand, offer, or provide something to someone",
+      "to carry or take someone or something toward the place where you are",
+      "to turn your eyes toward someone or something in order to see them"
+    ],
+    "answer": 0,
+    "explanation": "Patterns: leave the door open, leave a message, leave your keys at home."
+  },
+  {
+    "id": "G3500-1905-S3-M1",
+    "senseId": "G3500-1905-S3",
+    "type": "MEANING",
+    "prompt": "He is currently on sick leave for a week.",
+    "target": "leave",
+    "options": [
+      "a period of officially allowed time away from work or duty",
+      "the brand or manufacturer of a product such as a car",
+      "an act of directing your eyes at something, or the expression on someone's face",
+      "a short period of rest between periods of work or study"
+    ],
+    "answer": 0,
+    "explanation": "Uncountable noun; common collocations: on sick leave, ask for leave."
+  },
+  {
+    "id": "G3500-1100-S1-M1",
+    "senseId": "G3500-1100-S1",
+    "type": "MEANING",
+    "prompt": "Katie had drawn a cottage with a little stream running next to it.",
+    "target": "draw",
+    "options": [
+      "to make a picture or diagram using a pen, pencil, or chalk",
+      "to send an object through the air using a quick movement of your arm and hand",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Both transitive and intransitive, e.g. draw a map, draw well."
+  },
+  {
+    "id": "G3500-1100-S2-M1",
+    "senseId": "G3500-1100-S2",
+    "type": "MEANING",
+    "prompt": "The lantern festival drew huge crowds.",
+    "target": "drew",
+    "options": [
+      "to attract people, attention, or interest",
+      "to send an object through the air using a quick movement of your arm and hand",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: draw a crowd, draw attention, draw criticism."
+  },
+  {
+    "id": "G3500-1100-S3-M1",
+    "senseId": "G3500-1100-S3",
+    "type": "MEANING",
+    "prompt": "It is too early to draw a final conclusion from a single experiment.",
+    "target": "draw",
+    "options": [
+      "to pull something gently, take money out of an account, or reach a conclusion",
+      "to send an object through the air using a quick movement of your arm and hand",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: draw the curtains, draw money, draw a conclusion."
+  },
+  {
+    "id": "G3500-1100-S4-M1",
+    "senseId": "G3500-1100-S4",
+    "type": "MEANING",
+    "prompt": "The exciting football match ended in a 2-2 draw.",
+    "target": "draw",
+    "options": [
+      "a game or competition that finishes with both sides having the same score",
+      "a short period of rest between periods of work or study",
+      "the money that someone regularly earns for doing a job",
+      "a set of printed or written pages fastened together inside a cover"
+    ],
+    "answer": 0,
+    "explanation": "Common expression: end in a draw."
+  },
+  {
+    "id": "G3500-1290-S1-M1",
+    "senseId": "G3500-1290-S1",
+    "type": "MEANING",
+    "prompt": "The old tree was about to fall in the strong wind.",
+    "target": "fall",
+    "options": [
+      "to drop down toward the ground suddenly or by accident",
+      "to shout or speak loudly to get someone's attention",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Intransitive verb; irregular forms: fall - fell - fallen."
+  },
+  {
+    "id": "G3500-1290-S1-L1",
+    "senseId": "G3500-1290-S1",
+    "type": "LISTENING",
+    "prompt": "The old tree was about to fall in the strong wind.",
+    "target": "fall",
+    "options": [
+      "to drop down toward the ground suddenly or by accident",
+      "to shout or speak loudly to get someone's attention",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Intransitive verb; irregular forms: fall - fell - fallen.",
+    "audio": "audio/G3500-1290-S1.ogg"
+  },
+  {
+    "id": "G3500-1290-S2-M1",
+    "senseId": "G3500-1290-S2",
+    "type": "MEANING",
+    "prompt": "Temperatures drop quickly and often fall below zero at night.",
+    "target": "fall",
+    "options": [
+      "to decrease in amount, level, price, or temperature, or enter a new state",
+      "to shout or speak loudly to get someone's attention",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: temperatures fall, fall asleep, fall silent."
+  },
+  {
+    "id": "G3500-1290-S3-M1",
+    "senseId": "G3500-1290-S3",
+    "type": "MEANING",
+    "prompt": "The new college term begins in the fall.",
+    "target": "fall",
+    "options": [
+      "the season between summer and winter (mainly US English)",
+      "the act of speaking to someone by telephone, or a loud cry",
+      "a set of printed or written pages fastened together inside a cover",
+      "the brand or manufacturer of a product such as a car"
+    ],
+    "answer": 0,
+    "explanation": "Equivalent to autumn in British English."
+  },
+  {
+    "id": "G3500-2941-S1-M1",
+    "senseId": "G3500-2941-S1",
+    "type": "MEANING",
+    "prompt": "I set my alarm for six o'clock so I would not miss the train.",
+    "target": "set",
+    "options": [
+      "to put something carefully in a place, or adjust a machine or goal to a desired level",
+      "to receive, obtain, or buy something",
+      "to be upright on your feet rather than sitting or lying down",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: set an alarm, set a goal, set the table, set an example."
+  },
+  {
+    "id": "G3500-2941-S1-L1",
+    "senseId": "G3500-2941-S1",
+    "type": "LISTENING",
+    "prompt": "I set my alarm for six o'clock so I would not miss the train.",
+    "target": "set",
+    "options": [
+      "to put something carefully in a place, or adjust a machine or goal to a desired level",
+      "to receive, obtain, or buy something",
+      "to be upright on your feet rather than sitting or lying down",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: set an alarm, set a goal, set the table, set an example.",
+    "audio": "audio/G3500-2941-S1.ogg"
+  },
+  {
+    "id": "G3500-2941-S2-M1",
+    "senseId": "G3500-2941-S2",
+    "type": "MEANING",
+    "prompt": "We watched the sun set slowly behind the distant hills.",
+    "target": "set",
+    "options": [
+      "for the sun or moon to move down below the horizon, or to release someone into freedom",
+      "to receive, obtain, or buy something",
+      "to be upright on your feet rather than sitting or lying down",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Common expressions: the sun sets in the west, set a bird free."
+  },
+  {
+    "id": "G3500-2941-S3-M1",
+    "senseId": "G3500-2941-S3",
+    "type": "MEANING",
+    "prompt": "My grandfather gave me a wooden chess set for my birthday.",
+    "target": "set",
+    "options": [
+      "a group of similar things that belong together or are used together",
+      "to receive, obtain, or buy something",
+      "a clear opinion or public attitude on an issue, or a small stall/booth for selling goods",
+      "an injury in the skin made by something sharp"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: a chess set, a set of keys, a TV set."
+  },
+  {
+    "id": "G3500-1962-S1-M1",
+    "senseId": "G3500-1962-S1",
+    "type": "MEANING",
+    "prompt": "We sneaked out while Jessie's mom was not looking.",
+    "target": "look",
+    "options": [
+      "to turn your eyes toward someone or something in order to see them",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to go away from a place or person",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Intransitive verb; usually followed by at + object."
+  },
+  {
+    "id": "G3500-1962-S1-L1",
+    "senseId": "G3500-1962-S1",
+    "type": "LISTENING",
+    "prompt": "We sneaked out while Jessie's mom was not looking.",
+    "target": "look",
+    "options": [
+      "to turn your eyes toward someone or something in order to see them",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to go away from a place or person",
+      "to carry, move, or bring someone or something from one place to another"
+    ],
+    "answer": 0,
+    "explanation": "Intransitive verb; usually followed by at + object.",
+    "audio": "audio/G3500-1962-S1.ogg"
+  },
+  {
+    "id": "G3500-1962-S2-M1",
+    "senseId": "G3500-1962-S2",
+    "type": "MEANING",
+    "prompt": "You look much happier after a good night's sleep.",
+    "target": "look",
+    "options": [
+      "to seem or appear to have a particular quality or feeling",
+      "to arrange to have a seat, room, or ticket before you use it",
+      "to express an idea or feeling in a particular way with words",
+      "to go away from a place or person"
+    ],
+    "answer": 0,
+    "explanation": "Linking verb followed by an adjective (look tired) or like + noun (look like rain)."
+  },
+  {
+    "id": "G3500-1962-S3-M1",
+    "senseId": "G3500-1962-S3",
+    "type": "MEANING",
+    "prompt": "Could you take a quick look at my essay before I hand it in?",
+    "target": "look",
+    "options": [
+      "an act of directing your eyes at something, or the expression on someone's face",
+      "a set of printed or written pages fastened together inside a cover",
+      "a period of officially allowed time away from work or duty",
+      "the brand or manufacturer of a product such as a car"
+    ],
+    "answer": 0,
+    "explanation": "Common expressions: have a look at, a surprised look on one's face."
+  },
+  {
+    "id": "G3500-2830-S1-M1",
+    "senseId": "G3500-2830-S1",
+    "type": "MEANING",
+    "prompt": "He runs five kilometers in the park every morning.",
+    "target": "run",
+    "options": [
+      "to move quickly on foot so that both feet leave the ground at each step",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+      "to receive, obtain, or buy something",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Intransitive verb; irregular forms: run - ran - run."
+  },
+  {
+    "id": "G3500-2830-S1-L1",
+    "senseId": "G3500-2830-S1",
+    "type": "LISTENING",
+    "prompt": "He runs five kilometers in the park every morning.",
+    "target": "run",
+    "options": [
+      "to move quickly on foot so that both feet leave the ground at each step",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+      "to receive, obtain, or buy something",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Intransitive verb; irregular forms: run - ran - run.",
+    "audio": "audio/G3500-2830-S1.ogg"
+  },
+  {
+    "id": "G3500-2830-S2-M1",
+    "senseId": "G3500-2830-S2",
+    "type": "MEANING",
+    "prompt": "She helps run a neighborhood bookstore.",
+    "target": "run",
+    "options": [
+      "to manage, control, or organize a business, shop, or activity",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+      "to receive, obtain, or buy something",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Transitive verb; e.g. run a company, run a restaurant, run a bookstore."
+  },
+  {
+    "id": "G3500-2830-S3-M1",
+    "senseId": "G3500-2830-S3",
+    "type": "MEANING",
+    "prompt": "Shuttle buses run between the campus and the subway station every ten minutes.",
+    "target": "run",
+    "options": [
+      "for a machine, program, or transport service to operate, or for a color to spread in water",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+      "to receive, obtain, or buy something",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: the engine runs smoothly, trains run every ten minutes."
+  },
+  {
+    "id": "G3500-2830-S4-M1",
+    "senseId": "G3500-2830-S4",
+    "type": "MEANING",
+    "prompt": "She decided to run for student council president this semester.",
+    "target": "run",
+    "options": [
+      "to try to be elected to a political post, or to publish an article or story",
+      "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+      "to receive, obtain, or buy something",
+      "to move something into a particular place or position"
+    ],
+    "answer": 0,
+    "explanation": "Common collocations: run for president, run a story in the newspaper."
+  }
+]

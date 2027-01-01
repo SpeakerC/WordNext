@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">WordNext</string>
+    <color name="icon_bg">#FFFFFF</color>
+    <color name="window_bg">#F7F8F4</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

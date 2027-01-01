@@ -1,0 +1,3588 @@
+[
+  {
+    "word_id": "G3500-0063",
+    "lemma_id": "LEM-address",
+    "word": "address",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "əˈdrɛs",
+      "uk": "əˈdres"
+    },
+    "forms": {
+      "plural": "addresses",
+      "third_person": "addresses",
+      "past": "addressed",
+      "past_participle": "addressed",
+      "present_participle": "addressing",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "addressee",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "unaddressed",
+        "part_of_speech": "adj."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A2",
+      "theme_tags": [
+        "daily_life",
+        "communication",
+        "problem_solving"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4",
+        "rare_meaning"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-0063-S1",
+        "part_of_speech": "n.",
+        "sense_type": "core",
+        "definition_en": "the details of where a person lives or where a place is",
+        "definition_zh": "地址；住址",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Countable noun; common collocations include home address and email address.",
+        "examples": [
+          {
+            "example_id": "G3500-0063-S1-E1",
+            "example_en": "Please write your address clearly on the envelope.",
+            "example_zh": "请在信封上写清楚你的地址。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-0063-S2",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to deal with or try to solve a problem or issue",
+        "definition_zh": "处理，解决；应对",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Transitive verb; often used with problem, issue, concern, or need.",
+        "examples": [
+          {
+            "example_id": "G3500-0063-S2-E1",
+            "example_en": "The mayor will address the issue at the forum.",
+            "example_zh": "市长将在论坛上解决这一问题。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-0063-S3",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to speak formally to a group of people",
+        "definition_zh": "演讲；向……发表讲话",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Formal transitive verb; often used with meeting, audience, or conference.",
+        "examples": [
+          {
+            "example_id": "G3500-0063-S3-E1",
+            "example_en": "She addressed the meeting for ten minutes.",
+            "example_zh": "她向会议作了十分钟发言。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-0063-P1",
+        "phrase_en": "email address",
+        "definition_en": "a series of letters and symbols used to send electronic mail to someone",
+        "definition_zh": "电子邮箱地址",
+        "example_en": "Please leave your email address so we can send you the slides.",
+        "example_zh": "请留下你的电子邮箱地址，以便我们把幻灯片发给你。"
+      },
+      {
+        "phrase_id": "G3500-0063-P2",
+        "phrase_en": "address a problem",
+        "definition_en": "to take action to deal with a difficulty",
+        "definition_zh": "解决问题",
+        "example_en": "The school took quick steps to address the problem of noise.",
+        "example_zh": "学校迅速采取措施解决了噪音问题。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-0464",
+    "lemma_id": "LEM-book",
+    "word": "book",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "bʊk",
+      "uk": "bʊk"
+    },
+    "forms": {
+      "plural": "books",
+      "third_person": "books",
+      "past": "booked",
+      "past_participle": "booked",
+      "present_participle": "booking",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "booklet",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "booking",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "bookmark",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "education",
+        "daily_life",
+        "travel"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4",
+        "rare_meaning"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-0464-S1",
+        "part_of_speech": "n.",
+        "sense_type": "core",
+        "definition_en": "a set of printed or written pages fastened together inside a cover",
+        "definition_zh": "书；本子；书籍",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Countable noun; also used for blank notebooks or records.",
+        "examples": [
+          {
+            "example_id": "G3500-0464-S1-E1",
+            "example_en": "I borrowed a history book from the school library.",
+            "example_zh": "我从学校图书馆借了一本历史书。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-0464-S2",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to arrange to have a seat, room, or ticket before you use it",
+        "definition_zh": "预订（票、房间、座位）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Transitive verb; common patterns: book a room / ticket / flight.",
+        "examples": [
+          {
+            "example_id": "G3500-0464-S2-E1",
+            "example_en": "We should book the train tickets in advance.",
+            "example_zh": "我们应该提前预订火车票。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-0464-P1",
+        "phrase_en": "book in advance",
+        "definition_en": "to reserve a ticket, table, or room ahead of time",
+        "definition_zh": "提前预订",
+        "example_en": "The restaurant is popular, so it is wise to book in advance.",
+        "example_zh": "这家餐厅很受欢迎，所以最好提前预订。"
+      },
+      {
+        "phrase_id": "G3500-0464-P2",
+        "phrase_en": "by the book",
+        "definition_en": "strictly following all official rules and procedures",
+        "definition_zh": "照章办事；按规矩",
+        "example_en": "Our new manager always does everything strictly by the book.",
+        "example_zh": "我们的新经理做任何事都严格照章办事。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-2554",
+    "lemma_id": "LEM-present",
+    "word": "present",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "ˈprɛznt",
+      "uk": "ˈprez(ə)nt"
+    },
+    "forms": {
+      "plural": "presents",
+      "third_person": "presents",
+      "past": "presented",
+      "past_participle": "presented",
+      "present_participle": "presenting",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "presence",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "presentation",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "presenter",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "presently",
+        "part_of_speech": "adv."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A2",
+      "theme_tags": [
+        "daily_life",
+        "time",
+        "communication"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4",
+        "rare_meaning"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-2554-S1",
+        "part_of_speech": "n.",
+        "sense_type": "core",
+        "definition_en": "something that you give to someone as a gift",
+        "definition_zh": "礼物，赠品",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Countable noun; stressed on the first syllable.",
+        "examples": [
+          {
+            "example_id": "G3500-2554-S1-E1",
+            "example_en": "She gave me a present for my birthday.",
+            "example_zh": "她送了我一份生日礼物。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2554-S2",
+        "part_of_speech": "adj.",
+        "sense_type": "core",
+        "definition_en": "existing or happening now",
+        "definition_zh": "现在的；目前的",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Used before a noun, e.g. the present situation.",
+        "examples": [
+          {
+            "example_id": "G3500-2554-S2-E1",
+            "example_en": "We need to focus on the present situation before making a plan.",
+            "example_zh": "制定计划前我们需要关注当前的形势。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2554-S3",
+        "part_of_speech": "adj.",
+        "sense_type": "rare",
+        "definition_en": "in a particular place; attending an event",
+        "definition_zh": "出席的；在场的",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Used after a verb or noun, e.g. be present at a meeting.",
+        "examples": [
+          {
+            "example_id": "G3500-2554-S3-E1",
+            "example_en": "Every member was present at the meeting.",
+            "example_zh": "每位成员都出席了会议。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2554-S4",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to give, award, or show something formally to other people",
+        "definition_zh": "呈奉，授予；呈现，展示",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Verb stress is on the second syllable (/prɪˈzent/); pattern: present someone with something.",
+        "examples": [
+          {
+            "example_id": "G3500-2554-S4-E1",
+            "example_en": "She was presented with an award for her volunteer work.",
+            "example_zh": "她因志愿服务获颁了一个奖项。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-2554-P1",
+        "phrase_en": "at present",
+        "definition_en": "at the current time; right now",
+        "definition_zh": "目前；现在",
+        "example_en": "At present, the museum is closed for repairs.",
+        "example_zh": "目前这家博物馆因修缮而闭馆。"
+      },
+      {
+        "phrase_id": "G3500-2554-P2",
+        "phrase_en": "be present at",
+        "definition_en": "to attend an event or meeting in person",
+        "definition_zh": "出席；在场",
+        "example_en": "Over two hundred guests were present at the opening ceremony.",
+        "example_zh": "两百多位嘉宾出席了开幕式。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-3322",
+    "lemma_id": "LEM-take",
+    "word": "take",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "tek",
+      "uk": "teɪk"
+    },
+    "forms": {
+      "plural": null,
+      "third_person": "takes",
+      "past": "took",
+      "past_participle": "taken",
+      "present_participle": "taking",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "undertake",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "overtake",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "intake",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "mistake",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action",
+        "travel"
+      ],
+      "exam_tags": [
+        "gaokao_3500"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-3322-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to carry, move, or bring someone or something from one place to another",
+        "definition_zh": "拿；带走；带（某人）去",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Transitive verb; contrast with bring (toward the speaker).",
+        "examples": [
+          {
+            "example_id": "G3500-3322-S1-E1",
+            "example_en": "Would you mind taking Susie home after school?",
+            "example_zh": "放学后请你带苏茜回家好吗？"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-3322-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to need a certain amount of time, effort, or money",
+        "definition_zh": "花费（时间、精力）；需要",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common pattern: It takes (someone) time to do something.",
+        "examples": [
+          {
+            "example_id": "G3500-3322-S2-E1",
+            "example_en": "It takes about twenty minutes to walk to the station.",
+            "example_zh": "走到车站大约需要二十分钟。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-3322-S3",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to use a form of public transport to travel somewhere",
+        "definition_zh": "乘坐（交通工具）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: take a bus / train / taxi / subway.",
+        "examples": [
+          {
+            "example_id": "G3500-3322-S3-E1",
+            "example_en": "I usually take the subway to work on rainy days.",
+            "example_zh": "下雨天我通常坐地铁去上班。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-3322-S4",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to swallow medicine or participate in an exam or class",
+        "definition_zh": "服用（药）；参加（考试、课程）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: take medicine, take an exam, take a course.",
+        "examples": [
+          {
+            "example_id": "G3500-3322-S4-E1",
+            "example_en": "Remember to take this medicine twice a day after meals.",
+            "example_zh": "记得每天饭后服用两次这种药。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-3322-P1",
+        "phrase_en": "take part in",
+        "definition_en": "to join and be involved in an activity or event",
+        "definition_zh": "参加；参与",
+        "example_en": "Many students took part in the science competition.",
+        "example_zh": "许多学生参加了这次科学竞赛。"
+      },
+      {
+        "phrase_id": "G3500-3322-P2",
+        "phrase_en": "take care of",
+        "definition_en": "to look after someone or deal with something responsibly",
+        "definition_zh": "照顾；负责处理",
+        "example_en": "My neighbor helped take care of our cat while we were away.",
+        "example_zh": "我们外出时邻居帮忙照顾了我们的猫。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-1493",
+    "lemma_id": "LEM-get",
+    "word": "get",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "ɡɛt",
+      "uk": "get"
+    },
+    "forms": {
+      "plural": null,
+      "third_person": "gets",
+      "past": "got",
+      "past_participle": "got/gotten",
+      "present_participle": "getting",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "forget",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "getaway",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-1493-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to receive, obtain, or buy something",
+        "definition_zh": "得到；获得；买到",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Transitive verb; very common in everyday speech.",
+        "examples": [
+          {
+            "example_id": "G3500-1493-S1-E1",
+            "example_en": "We need to get help quickly!",
+            "example_zh": "我们需要马上得到帮助！"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1493-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to change and become a particular state or condition",
+        "definition_zh": "变得；成为",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Linking verb followed by an adjective, e.g. get dark, get tired.",
+        "examples": [
+          {
+            "example_id": "G3500-1493-S2-E1",
+            "example_en": "It gets dark much earlier in winter.",
+            "example_zh": "冬天黑得要早得多。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1493-S3",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to arrive at or reach a place",
+        "definition_zh": "到达；抵达",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Often followed by to + place, or directly by home / here / there.",
+        "examples": [
+          {
+            "example_id": "G3500-1493-S3-E1",
+            "example_en": "Text me as soon as you get to the airport.",
+            "example_zh": "你一到机场就给我发短信。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-1493-P1",
+        "phrase_en": "get along with",
+        "definition_en": "to have a friendly relationship with someone",
+        "definition_zh": "与……相处融洽",
+        "example_en": "She gets along well with all her new classmates.",
+        "example_zh": "她和所有新同学都相处得很融洽。"
+      },
+      {
+        "phrase_id": "G3500-1493-P2",
+        "phrase_en": "get over",
+        "definition_en": "to recover from an illness, shock, or difficulty",
+        "definition_zh": "克服；从……中恢复过来",
+        "example_en": "It took him two weeks to get over the flu.",
+        "example_zh": "他花了两周才从流感中恢复过来。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-1993",
+    "lemma_id": "LEM-make",
+    "word": "make",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "mek",
+      "uk": "meɪk"
+    },
+    "forms": {
+      "plural": "makes",
+      "third_person": "makes",
+      "past": "made",
+      "past_participle": "made",
+      "present_participle": "making",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "maker",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "homemade",
+        "part_of_speech": "adj."
+      },
+      {
+        "word": "remake",
+        "part_of_speech": "v."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "work",
+        "action"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-1993-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to create, build, or produce something",
+        "definition_zh": "制造；制作；做",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Transitive verb; used for physical objects, meals, plans, or decisions.",
+        "examples": [
+          {
+            "example_id": "G3500-1993-S1-E1",
+            "example_en": "I am going to show you how to make a box for your tools.",
+            "example_zh": "我来教你怎么做一个箱子来存放工具。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1993-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to cause someone or something to feel, become, or do something",
+        "definition_zh": "使；促使；迫使",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Causative verb; patterns: make someone + adj. / make someone + bare infinitive.",
+        "examples": [
+          {
+            "example_id": "G3500-1993-S2-E1",
+            "example_en": "The good news made everyone in the room smile.",
+            "example_zh": "这个好消息让屋里的每个人都露出了笑容。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1993-S3",
+        "part_of_speech": "n.",
+        "sense_type": "rare",
+        "definition_en": "the brand or manufacturer of a product such as a car",
+        "definition_zh": "品牌；样式；型号",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Countable noun; often in the question What make of car is it?",
+        "examples": [
+          {
+            "example_id": "G3500-1993-S3-E1",
+            "example_en": "Do you know what make of bicycle she bought?",
+            "example_zh": "你知道她买的是什么牌子的自行车吗？"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-1993-P1",
+        "phrase_en": "make sure",
+        "definition_en": "to check carefully so that something is certain to happen or be true",
+        "definition_zh": "确保；查明",
+        "example_en": "Make sure you lock the front door before leaving.",
+        "example_zh": "出门前确保把前门锁好。"
+      },
+      {
+        "phrase_id": "G3500-1993-P2",
+        "phrase_en": "make up one's mind",
+        "definition_en": "to reach a firm decision after thinking",
+        "definition_zh": "下定决心；做出决定",
+        "example_en": "He has not made up his mind which university to choose.",
+        "example_zh": "他还没决定要选哪所大学。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-2625",
+    "lemma_id": "LEM-put",
+    "word": "put",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "pʊt",
+      "uk": "pʊt"
+    },
+    "forms": {
+      "plural": null,
+      "third_person": "puts",
+      "past": "put",
+      "past_participle": "put",
+      "present_participle": "putting",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "input",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "output",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-2625-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to move something into a particular place or position",
+        "definition_zh": "放，摆；安置",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Transitive verb; usually needs a location phrase (on, in, under, etc.).",
+        "examples": [
+          {
+            "example_id": "G3500-2625-S1-E1",
+            "example_en": "He put the coffee on the table.",
+            "example_zh": "他把咖啡放在桌上。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2625-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to cause someone or something to be in a particular condition or situation",
+        "definition_zh": "使处于（某种状态）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: put someone in danger, put an idea into practice.",
+        "examples": [
+          {
+            "example_id": "G3500-2625-S2-E1",
+            "example_en": "Driving too fast can put everyone on the road in danger.",
+            "example_zh": "开车太快会使路上的所有人都处于危险之中。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2625-S3",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to express an idea or feeling in a particular way with words",
+        "definition_zh": "表达；措辞",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common expressions: to put it simply, well put.",
+        "examples": [
+          {
+            "example_id": "G3500-2625-S3-E1",
+            "example_en": "To put it simply, we need more practice before the match.",
+            "example_zh": "简单来说，我们在比赛前需要更多练习。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-2625-P1",
+        "phrase_en": "put forward",
+        "definition_en": "to suggest an idea, plan, or proposal for others to consider",
+        "definition_zh": "提出（建议、计划）",
+        "example_en": "She put forward a practical plan to reduce plastic waste.",
+        "example_zh": "她提出了一项切实可行的减少塑料垃圾的计划。"
+      },
+      {
+        "phrase_id": "G3500-2625-P2",
+        "phrase_en": "put off",
+        "definition_en": "to delay an event or task until a later time",
+        "definition_zh": "推迟；拖延",
+        "example_en": "They had to put off the outdoor concert because of heavy rain.",
+        "example_zh": "因为下大雨，他们不得不推迟露天音乐会。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-3532",
+    "lemma_id": "LEM-turn",
+    "word": "turn",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "tɝn",
+      "uk": "tɜːn"
+    },
+    "forms": {
+      "plural": "turns",
+      "third_person": "turns",
+      "past": "turned",
+      "past_participle": "turned",
+      "present_participle": "turning",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "turning",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "return",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "overturn",
+        "part_of_speech": "v."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action",
+        "travel"
+      ],
+      "exam_tags": [
+        "gaokao_3500"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-3532-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to move your body, a wheel, or a vehicle in a different direction or in a circle",
+        "definition_zh": "转身；旋转；转弯",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Both transitive and intransitive, e.g. turn left, turn the key.",
+        "examples": [
+          {
+            "example_id": "G3500-3532-S1-E1",
+            "example_en": "Ricky turned and walked away.",
+            "example_zh": "里基转身走了。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-3532-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to change into a different state, color, or age",
+        "definition_zh": "变成；转变",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Linking verb followed by an adjective or age, e.g. turn red, turn eighteen.",
+        "examples": [
+          {
+            "example_id": "G3500-3532-S2-E1",
+            "example_en": "The leaves turn bright yellow every autumn.",
+            "example_zh": "树叶每年秋天都会变成亮黄色。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-3532-S3",
+        "part_of_speech": "n.",
+        "sense_type": "core",
+        "definition_en": "a chance or duty to do something one after another in a group",
+        "definition_zh": "轮流；（轮流的）次序",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common expressions: take turns, wait your turn, it's your turn.",
+        "examples": [
+          {
+            "example_id": "G3500-3532-S3-E1",
+            "example_en": "It is your turn to clean the blackboard today.",
+            "example_zh": "今天轮到你擦黑板了。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-3532-P1",
+        "phrase_en": "in turn",
+        "definition_en": "one after another in a regular order, or as a result of something earlier",
+        "definition_zh": "依次，轮流；反过来",
+        "example_en": "Each student spoke in turn during the class discussion.",
+        "example_zh": "课堂讨论时每位同学依次发言。"
+      },
+      {
+        "phrase_id": "G3500-3532-P2",
+        "phrase_en": "turn out",
+        "definition_en": "to happen or be discovered to be in a particular way in the end",
+        "definition_zh": "结果是；证明是",
+        "example_en": "The weather turned out to be much warmer than we expected.",
+        "example_zh": "天气结果比我们预料的要暖和得多。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-1499",
+    "lemma_id": "LEM-give",
+    "word": "give",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "ɡɪv",
+      "uk": "gɪv"
+    },
+    "forms": {
+      "plural": null,
+      "third_person": "gives",
+      "past": "gave",
+      "past_participle": "given",
+      "present_participle": "giving",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "giver",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "forgive",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "gift",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action",
+        "communication"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-1499-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to hand, offer, or provide something to someone",
+        "definition_zh": "给；递给；给予；提供",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Often takes two objects: give someone something / give something to someone.",
+        "examples": [
+          {
+            "example_id": "G3500-1499-S1-E1",
+            "example_en": "Researchers were given a grant to continue their work.",
+            "example_zh": "研究人员获得了一笔经费以继续他们的工作。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1499-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to perform an action, speech, or expression",
+        "definition_zh": "发表（演讲）；做出（动作、表情）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Used with nouns like a speech, a lecture, a smile, a shrug.",
+        "examples": [
+          {
+            "example_id": "G3500-1499-S2-E1",
+            "example_en": "The professor will give a lecture on space exploration tomorrow.",
+            "example_zh": "教授明天将作一场关于太空探索的讲座。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-1499-P1",
+        "phrase_en": "give up",
+        "definition_en": "to stop trying to do something or stop a habit",
+        "definition_zh": "放弃；戒除",
+        "example_en": "Even when the task was hard, she refused to give up.",
+        "example_zh": "即使任务很艰难，她也没有放弃。"
+      },
+      {
+        "phrase_id": "G3500-1499-P2",
+        "phrase_en": "give in",
+        "definition_en": "to finally agree to what someone wants after arguing or resisting",
+        "definition_zh": "屈服；让步",
+        "example_en": "After hours of debate, the other side finally gave in.",
+        "example_zh": "经过几小时辩论，对方最终让步了。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-0502",
+    "lemma_id": "LEM-break",
+    "word": "break",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "brek",
+      "uk": "breɪk"
+    },
+    "forms": {
+      "plural": "breaks",
+      "third_person": "breaks",
+      "past": "broke",
+      "past_participle": "broken",
+      "present_participle": "breaking",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "broken",
+        "part_of_speech": "adj."
+      },
+      {
+        "word": "breakable",
+        "part_of_speech": "adj."
+      },
+      {
+        "word": "breakthrough",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "outbreak",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action",
+        "time"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-0502-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to separate into two or more pieces, or stop working because of damage",
+        "definition_zh": "打破；折断；损坏",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Both transitive and intransitive, e.g. break a window, the glass broke.",
+        "examples": [
+          {
+            "example_id": "G3500-0502-S1-E1",
+            "example_en": "Be careful not to break the glass bowl.",
+            "example_zh": "小心别把玻璃碗打碎了。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-0502-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to fail to obey a rule, law, or promise, or to end a repeated pattern",
+        "definition_zh": "违反（规定、法律）；打破（僵局、循环）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: break the law, break a promise, break the cycle.",
+        "examples": [
+          {
+            "example_id": "G3500-0502-S2-E1",
+            "example_en": "We need to break the cycle of poverty and crime in the inner cities.",
+            "example_zh": "我们需要打破旧城区里贫困和犯罪的恶性循环。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-0502-S3",
+        "part_of_speech": "n.",
+        "sense_type": "core",
+        "definition_en": "a short period of rest between periods of work or study",
+        "definition_zh": "休息；课间；间隙",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Countable noun; common collocations: take a break, lunch break.",
+        "examples": [
+          {
+            "example_id": "G3500-0502-S3-E1",
+            "example_en": "Let us take a ten-minute break and grab some water.",
+            "example_zh": "咱们休息十分钟，去喝点水吧。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-0502-P1",
+        "phrase_en": "break through",
+        "definition_en": "to force a way past a barrier or make an important new discovery",
+        "definition_zh": "突破；突围",
+        "example_en": "Scientists worked for years to break through this technical barrier.",
+        "example_zh": "科学家们努力多年才突破了这一技术壁垒。"
+      },
+      {
+        "phrase_id": "G3500-0502-P2",
+        "phrase_en": "break down",
+        "definition_en": "to stop working (of a machine or vehicle), or to fail completely",
+        "definition_zh": "（机器、车辆）出故障；谈判破裂",
+        "example_en": "Our bus broke down halfway to the airport.",
+        "example_zh": "我们的巴士在去机场的半路上抛锚了。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-0768",
+    "lemma_id": "LEM-come",
+    "word": "come",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "kʌm",
+      "uk": "kʌm"
+    },
+    "forms": {
+      "plural": null,
+      "third_person": "comes",
+      "past": "came",
+      "past_participle": "come",
+      "present_participle": "coming",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "become",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "outcome",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "income",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "overcome",
+        "part_of_speech": "v."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-0768-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to move toward the speaker or arrive at a place",
+        "definition_zh": "来；来到；到达",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Intransitive verb; contrast with go (away from the speaker).",
+        "examples": [
+          {
+            "example_id": "G3500-0768-S1-E1",
+            "example_en": "Let me know when they come.",
+            "example_zh": "他们来了就告诉我。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-0768-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to happen, appear, or originate from a particular place or source",
+        "definition_zh": "发生；出现；来自",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common pattern: come from + place/source.",
+        "examples": [
+          {
+            "example_id": "G3500-0768-S2-E1",
+            "example_en": "Most of the city's drinking water comes from mountain rivers.",
+            "example_zh": "这座城市的大部分饮用水来自山间河流。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-0768-P1",
+        "phrase_en": "come true",
+        "definition_en": "to actually happen as wished or dreamed",
+        "definition_zh": "实现；成真",
+        "example_en": "With years of hard work, her dream of studying abroad finally came true.",
+        "example_zh": "经过多年努力，她出国留学的梦想终于实现了。"
+      },
+      {
+        "phrase_id": "G3500-0768-P2",
+        "phrase_en": "come up with",
+        "definition_en": "to think of or produce a new idea, plan, or answer",
+        "definition_zh": "想出；提出（主意、方案）",
+        "example_en": "The team came up with a clever way to save electricity.",
+        "example_zh": "团队想出了一个省电的好办法。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-0517",
+    "lemma_id": "LEM-bring",
+    "word": "bring",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "brɪŋ",
+      "uk": "brɪŋ"
+    },
+    "forms": {
+      "plural": null,
+      "third_person": "brings",
+      "past": "brought",
+      "past_participle": "brought",
+      "present_participle": "bringing",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "upbringing",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-0517-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to carry or take someone or something toward the place where you are",
+        "definition_zh": "带来；拿来；领来",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Transitive verb; pattern: bring someone something / bring something to someone.",
+        "examples": [
+          {
+            "example_id": "G3500-0517-S1-E1",
+            "example_en": "Did you bring an umbrella with you today?",
+            "example_zh": "你今天带伞了吗？"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-0517-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to cause a particular result, feeling, or situation to happen",
+        "definition_zh": "引起；促使；带来（结果、变化）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Often used with abstract nouns like change, joy, relief, or peace.",
+        "examples": [
+          {
+            "example_id": "G3500-0517-S2-E1",
+            "example_en": "The new railway brought rapid growth to the small town.",
+            "example_zh": "这条新铁路给这座小镇带来了快速发展。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-0517-P1",
+        "phrase_en": "bring about",
+        "definition_en": "to cause something important to happen",
+        "definition_zh": "引起；导致；促成",
+        "example_en": "New clean-energy policies have brought about cleaner air in the city.",
+        "example_zh": "新的清洁能源政策让城市的空气变得更加清新。"
+      },
+      {
+        "phrase_id": "G3500-0517-P2",
+        "phrase_en": "bring up",
+        "definition_en": "to raise a child, or to mention a topic in conversation",
+        "definition_zh": "抚养；提出（话题）",
+        "example_en": "She was brought up by her grandparents in a coastal village.",
+        "example_zh": "她在海边的一个村庄里由祖父母抚养长大。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-0570",
+    "lemma_id": "LEM-call",
+    "word": "call",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "kɔl",
+      "uk": "kɔːl"
+    },
+    "forms": {
+      "plural": "calls",
+      "third_person": "calls",
+      "past": "called",
+      "past_participle": "called",
+      "present_participle": "calling",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "caller",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "recall",
+        "part_of_speech": "v."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "communication",
+        "daily_life"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-0570-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to shout or speak loudly to get someone's attention",
+        "definition_zh": "喊；叫；呼唤",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Often used with out (call out) or a person's name.",
+        "examples": [
+          {
+            "example_id": "G3500-0570-S1-E1",
+            "example_en": "I heard someone calling in the distance.",
+            "example_zh": "我听到远处有人在叫。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-0570-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to give someone or something a particular name or description",
+        "definition_zh": "把……叫做；称呼",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Pattern: call someone/something + noun, or be called + name.",
+        "examples": [
+          {
+            "example_id": "G3500-0570-S2-E1",
+            "example_en": "Most of his friends call him Sam.",
+            "example_zh": "他的大多数朋友都叫他山姆。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-0570-S3",
+        "part_of_speech": "n.",
+        "sense_type": "core",
+        "definition_en": "the act of speaking to someone by telephone, or a loud cry",
+        "definition_zh": "电话，通话；呼喊",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: make a phone call, give someone a call.",
+        "examples": [
+          {
+            "example_id": "G3500-0570-S3-E1",
+            "example_en": "I missed your call because my phone was on silent.",
+            "example_zh": "我错过了你的电话，因为我手机开了静音。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-0570-P1",
+        "phrase_en": "call for",
+        "definition_en": "to publicly demand or clearly require something",
+        "definition_zh": "要求；需要；呼吁",
+        "example_en": "Solving this complex puzzle calls for patience and focus.",
+        "example_zh": "解开这个复杂的谜题需要耐心和专注。"
+      },
+      {
+        "phrase_id": "G3500-0570-P2",
+        "phrase_en": "call off",
+        "definition_en": "to decide that a planned event will not take place",
+        "definition_zh": "取消（计划、活动）",
+        "example_en": "The match was called off due to thick fog.",
+        "example_zh": "由于大雾，比赛被取消了。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-0928",
+    "lemma_id": "LEM-cut",
+    "word": "cut",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "kʌt",
+      "uk": "kʌt"
+    },
+    "forms": {
+      "plural": "cuts",
+      "third_person": "cuts",
+      "past": "cut",
+      "past_participle": "cut",
+      "present_participle": "cutting",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "cutter",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "shortcut",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "haircut",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action",
+        "economics"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-0928-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to divide, open, or shape something using a sharp tool such as a knife or scissors",
+        "definition_zh": "切；割；剪；削",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Transitive verb; irregular forms stay identical (cut - cut - cut).",
+        "examples": [
+          {
+            "example_id": "G3500-0928-S1-E1",
+            "example_en": "Do you want me to cut the cake into eight slices?",
+            "example_zh": "要我把蛋糕切成八块吗？"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-0928-S2",
+        "part_of_speech": "n.",
+        "sense_type": "core",
+        "definition_en": "an injury in the skin made by something sharp",
+        "definition_zh": "伤口；切口",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Countable noun; e.g. a deep cut on one's finger.",
+        "examples": [
+          {
+            "example_id": "G3500-0928-S2-E1",
+            "example_en": "Wash the cut with clean water before putting on a bandage.",
+            "example_zh": "贴创可贴之前先用清水冲洗一下伤口。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-0928-S3",
+        "part_of_speech": "n.",
+        "sense_type": "rare",
+        "definition_en": "a reduction in the amount, size, or cost of something",
+        "definition_zh": "削减；裁减；降低",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: budget cuts, price cuts, tax cuts.",
+        "examples": [
+          {
+            "example_id": "G3500-0928-S3-E1",
+            "example_en": "There will be budget cuts across all departments of the company.",
+            "example_zh": "公司所有部门都将削减预算。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-0928-P1",
+        "phrase_en": "cut off",
+        "definition_en": "to stop the supply of something or separate a place from contact with others",
+        "definition_zh": "切断；中断；使隔绝",
+        "example_en": "The snowstorm cut off power to several mountain villages.",
+        "example_zh": "暴风雪切断了几个山村的电力供应。"
+      },
+      {
+        "phrase_id": "G3500-0928-P2",
+        "phrase_en": "cut down on",
+        "definition_en": "to reduce the amount of something that you eat, use, or spend",
+        "definition_zh": "减少；缩减",
+        "example_en": "Doctors advised him to cut down on sugary drinks.",
+        "example_zh": "医生建议他减少含糖饮料的摄入。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-1663",
+    "lemma_id": "LEM-hold",
+    "word": "hold",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "hold",
+      "uk": "həʊld"
+    },
+    "forms": {
+      "plural": "holds",
+      "third_person": "holds",
+      "past": "held",
+      "past_participle": "held",
+      "present_participle": "holding",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "holder",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "uphold",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "withhold",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "household",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A2",
+      "theme_tags": [
+        "daily_life",
+        "action",
+        "society"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4",
+        "rare_meaning"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-1663-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to carry, grip, or keep something in your hands or arms",
+        "definition_zh": "拿；握住；抱住",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Transitive verb; e.g. hold hands, hold a box.",
+        "examples": [
+          {
+            "example_id": "G3500-1663-S1-E1",
+            "example_en": "She was holding a large box when she walked in.",
+            "example_zh": "她走进来时抱着一个大箱子。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1663-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to organize and carry out an event such as a meeting or competition",
+        "definition_zh": "举行；举办；召开",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Often used in the passive voice: The meeting will be held on Friday.",
+        "examples": [
+          {
+            "example_id": "G3500-1663-S2-E1",
+            "example_en": "The school will hold its annual sports meeting next month.",
+            "example_zh": "学校将于下个月举办一年一度的运动会。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1663-S3",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to have enough space inside to contain a certain number or amount",
+        "definition_zh": "容纳；盛得下",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Used for rooms, halls, vehicles, or containers.",
+        "examples": [
+          {
+            "example_id": "G3500-1663-S3-E1",
+            "example_en": "The auditorium can hold five hundred guests.",
+            "example_zh": "礼堂能容纳五百名客人。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1663-S4",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to believe an opinion firmly, or to remain true and valid",
+        "definition_zh": "认为，持有（观点）；保持有效",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common expressions: hold the view that..., this rule still holds.",
+        "examples": [
+          {
+            "example_id": "G3500-1663-S4-E1",
+            "example_en": "Many experts hold the view that early reading builds strong language skills.",
+            "example_zh": "许多专家认为早期阅读能培养扎实的语言能力。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-1663-P1",
+        "phrase_en": "hold on",
+        "definition_en": "to wait for a short time, especially on the phone, or to grip tightly",
+        "definition_zh": "等一下；不挂断电话；抓紧",
+        "example_en": "Please hold on for a second while I check the schedule.",
+        "example_zh": "请稍等一下，我查一下日程表。"
+      },
+      {
+        "phrase_id": "G3500-1663-P2",
+        "phrase_en": "hold back",
+        "definition_en": "to stop yourself from showing an emotion or doing something",
+        "definition_zh": "抑制；忍住；阻挡",
+        "example_en": "She could barely hold back her tears of joy at the graduation.",
+        "example_zh": "在毕业典礼上，她几乎忍不住喜悦的泪水。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-1840",
+    "lemma_id": "LEM-keep",
+    "word": "keep",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "kip",
+      "uk": "kiːp"
+    },
+    "forms": {
+      "plural": null,
+      "third_person": "keeps",
+      "past": "kept",
+      "past_participle": "kept",
+      "present_participle": "keeping",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "keeper",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "upkeep",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-1840-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to stay in a particular state, or cause someone or something to remain in that state",
+        "definition_zh": "保持；维持；使处于（某种状态）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Patterns: keep calm, keep someone awake, keep + -ing (continue doing).",
+        "examples": [
+          {
+            "example_id": "G3500-1840-S1-E1",
+            "example_en": "The loud traffic outside kept him awake all night.",
+            "example_zh": "外面嘈杂的车流声让他一整晚都没睡着。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1840-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to continue to have, store, or hold onto something without throwing it away",
+        "definition_zh": "保存；保留；存放",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: keep a diary, keep a receipt, keep a secret.",
+        "examples": [
+          {
+            "example_id": "G3500-1840-S2-E1",
+            "example_en": "Please keep your receipt in case you need to return the shoes.",
+            "example_zh": "请保留好小票，以防你需要退换这双鞋。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1840-S3",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to do what you promised to do, or to own and care for animals",
+        "definition_zh": "遵守（诺言、约定）；饲养",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: keep an appointment, keep a promise, keep a pet.",
+        "examples": [
+          {
+            "example_id": "G3500-1840-S3-E1",
+            "example_en": "Patients should call ahead if they cannot keep their appointments.",
+            "example_zh": "如果病人无法如约前来就诊，应该提前打电话告知。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-1840-P1",
+        "phrase_en": "keep up with",
+        "definition_en": "to move or make progress at the same speed as someone or something else",
+        "definition_zh": "跟上；不落后于",
+        "example_en": "She reads science articles every week to keep up with new discoveries.",
+        "example_zh": "她每周都读科学文章，以跟上最新的发现。"
+      },
+      {
+        "phrase_id": "G3500-1840-P2",
+        "phrase_en": "keep in touch",
+        "definition_en": "to stay in regular contact by calling, messaging, or meeting",
+        "definition_zh": "保持联系",
+        "example_en": "Even after graduation, we promised to keep in touch.",
+        "example_zh": "即使毕业后，我们也答应彼此保持联系。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-3179",
+    "lemma_id": "LEM-stand",
+    "word": "stand",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "stænd",
+      "uk": "stænd"
+    },
+    "forms": {
+      "plural": "stands",
+      "third_person": "stands",
+      "past": "stood",
+      "past_participle": "stood",
+      "present_participle": "standing",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "understand",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "withstand",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "outstanding",
+        "part_of_speech": "adj."
+      },
+      {
+        "word": "standpoint",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action",
+        "society"
+      ],
+      "exam_tags": [
+        "gaokao_3500"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-3179-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to be upright on your feet rather than sitting or lying down",
+        "definition_zh": "站；站立；起立",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Intransitive verb; also used for buildings located somewhere.",
+        "examples": [
+          {
+            "example_id": "G3500-3179-S1-E1",
+            "example_en": "It looks like we will have to stand because there are no seats left.",
+            "example_zh": "看来我们只能站着了，因为没有座位了。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-3179-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to accept or bear an unpleasant situation, pain, or behavior",
+        "definition_zh": "忍受；容忍；经得起",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Usually used in negatives or questions with can/could: can't stand doing something.",
+        "examples": [
+          {
+            "example_id": "G3500-3179-S2-E1",
+            "example_en": "I cannot stand waiting in long lines in the summer heat.",
+            "example_zh": "我实在受不了在大热天排长队。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-3179-S3",
+        "part_of_speech": "n.",
+        "sense_type": "rare",
+        "definition_en": "a clear opinion or public attitude on an issue, or a small stall/booth for selling goods",
+        "definition_zh": "立场，态度；摊位，看台",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: take a firm stand, a fruit stand, a newsstand.",
+        "examples": [
+          {
+            "example_id": "G3500-3179-S3-E1",
+            "example_en": "We bought fresh peaches from a roadside fruit stand.",
+            "example_zh": "我们在路边的水果摊买了新鲜桃子。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-3179-P1",
+        "phrase_en": "stand up",
+        "definition_en": "to rise to your feet from a sitting or lying position",
+        "definition_zh": "站起来；起立",
+        "example_en": "All the students stood up when the guest speaker entered the hall.",
+        "example_zh": "特邀嘉宾走进礼堂时，全体学生都站了起来。"
+      },
+      {
+        "phrase_id": "G3500-3179-P2",
+        "phrase_en": "stand for",
+        "definition_en": "to represent an abbreviation, symbol, or core principle",
+        "definition_zh": "代表；象征",
+        "example_en": "Do you know what the letters UN stand for?",
+        "example_zh": "你知道字母 UN 代表什么吗？"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-2442",
+    "lemma_id": "LEM-pick",
+    "word": "pick",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "pɪk",
+      "uk": "pɪk"
+    },
+    "forms": {
+      "plural": "picks",
+      "third_person": "picks",
+      "past": "picked",
+      "past_participle": "picked",
+      "present_participle": "picking",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "picky",
+        "part_of_speech": "adj."
+      },
+      {
+        "word": "pickup",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "toothpick",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A2",
+      "theme_tags": [
+        "daily_life",
+        "nature",
+        "action"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4",
+        "rare_meaning"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-2442-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to choose someone or something from a group",
+        "definition_zh": "挑选；选择",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Transitive verb; common pattern: pick something from a list.",
+        "examples": [
+          {
+            "example_id": "G3500-2442-S1-E1",
+            "example_en": "Students have to pick three courses from a list of fifteen.",
+            "example_zh": "学生必须从十五门课中选修三门。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2442-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to remove flowers, fruit, or leaves from a plant with your fingers",
+        "definition_zh": "采摘；摘取",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: pick apples, pick flowers, pick tea leaves.",
+        "examples": [
+          {
+            "example_id": "G3500-2442-S2-E1",
+            "example_en": "We spent Saturday morning picking strawberries on the farm.",
+            "example_zh": "我们周六上午在农场摘了草莓。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2442-S3",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to pluck the strings of a musical instrument, open a lock without a key, or deliberately find fault",
+        "definition_zh": "弹拨（琴弦）；撬开（锁）；刻意挑刺",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: pick a guitar, pick a lock, pick a fight.",
+        "examples": [
+          {
+            "example_id": "G3500-2442-S3-E1",
+            "example_en": "She began to pick a tune on the guitar.",
+            "example_zh": "她开始在吉他上弹奏曲调。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-2442-P1",
+        "phrase_en": "pick up",
+        "definition_en": "to lift something from a surface, collect someone in a vehicle, or learn a skill informally",
+        "definition_zh": "捡起；开车接（某人）；偶然学会",
+        "example_en": "My dad will pick me up from the train station at seven.",
+        "example_zh": "我爸爸七点会开车去火车站接我。"
+      },
+      {
+        "phrase_id": "G3500-2442-P2",
+        "phrase_en": "pick out",
+        "definition_en": "to select carefully from a group or recognize someone in a crowd",
+        "definition_zh": "挑选出；辨认出",
+        "example_en": "She helped me pick out a dark blue jacket for the interview.",
+        "example_zh": "她帮我为面试挑了一件深蓝色外套。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-3792",
+    "lemma_id": "LEM-work",
+    "word": "work",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "wɝk",
+      "uk": "wɜːk"
+    },
+    "forms": {
+      "plural": "works",
+      "third_person": "works",
+      "past": "worked",
+      "past_participle": "worked",
+      "present_participle": "working",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "worker",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "workshop",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "teamwork",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "hardworking",
+        "part_of_speech": "adj."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "work",
+        "daily_life",
+        "culture_arts"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4",
+        "rare_meaning"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-3792-S1",
+        "part_of_speech": "n.",
+        "sense_type": "core",
+        "definition_en": "a job or tasks that require physical or mental effort",
+        "definition_zh": "工作；劳动；事务",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Uncountable noun in this sense; do not say 'a work' for a job.",
+        "examples": [
+          {
+            "example_id": "G3500-3792-S1-E1",
+            "example_en": "There is not a lot of work at this time of the year.",
+            "example_zh": "每年这个时候工作机会都不多。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-3792-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to do a job for pay, or to make effort to achieve a goal",
+        "definition_zh": "工作；干活；努力做",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Intransitive verb; common patterns: work as a teacher, work on a project.",
+        "examples": [
+          {
+            "example_id": "G3500-3792-S2-E1",
+            "example_en": "My sister works as a software engineer in Shenzhen.",
+            "example_zh": "我姐姐在深圳当软件工程师。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-3792-S3",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to operate properly, or to have the desired effect and succeed",
+        "definition_zh": "运转；起作用；奏效",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Used for machines, plans, medicine, or methods.",
+        "examples": [
+          {
+            "example_id": "G3500-3792-S3-E1",
+            "example_en": "This simple trick really seems to work.",
+            "example_zh": "这个小窍门似乎真的管用。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-3792-S4",
+        "part_of_speech": "n.",
+        "sense_type": "rare",
+        "definition_en": "a piece of art, music, or literature created by an artist or writer, or an industrial factory (plural form)",
+        "definition_zh": "著作，作品；工厂（常用复数）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Countable for artworks (a work of art); works for a factory (a steelworks).",
+        "examples": [
+          {
+            "example_id": "G3500-3792-S4-E1",
+            "example_en": "The gallery displayed several famous works of modern sculpture.",
+            "example_zh": "美术馆展出了几件著名的现代雕塑作品。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-3792-P1",
+        "phrase_en": "work out",
+        "definition_en": "to solve a problem, calculate an answer, or exercise to stay fit",
+        "definition_zh": "解决；算出；锻炼身体",
+        "example_en": "He works out at the gym three mornings a week.",
+        "example_zh": "他每周有三个早晨去健身房锻炼。"
+      },
+      {
+        "phrase_id": "G3500-3792-P2",
+        "phrase_en": "out of work",
+        "definition_en": "not having a paid job at the moment",
+        "definition_zh": "失业；待业",
+        "example_en": "Several factory staff were out of work after the plant closed.",
+        "example_zh": "工厂关闭后，好几名工人失业了。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-1509",
+    "lemma_id": "LEM-go",
+    "word": "go",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "go",
+      "uk": "gəʊ"
+    },
+    "forms": {
+      "plural": "goes",
+      "third_person": "goes",
+      "past": "went",
+      "past_participle": "gone",
+      "present_participle": "going",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "ongoing",
+        "part_of_speech": "adj."
+      },
+      {
+        "word": "outgoing",
+        "part_of_speech": "adj."
+      },
+      {
+        "word": "undergo",
+        "part_of_speech": "v."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "travel",
+        "action"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-1509-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to move or travel from one place to another",
+        "definition_zh": "去；走；前往",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Intransitive verb; also used for roads or paths leading somewhere.",
+        "examples": [
+          {
+            "example_id": "G3500-1509-S1-E1",
+            "example_en": "We plan to go to the science museum this Sunday.",
+            "example_zh": "我们计划这个周日去科技馆。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1509-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to change into a usually worse or sudden state",
+        "definition_zh": "变成；变得（多指变坏）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Linking verb; common collocations: go bad, go wrong, go blind, go silent.",
+        "examples": [
+          {
+            "example_id": "G3500-1509-S2-E1",
+            "example_en": "Milk will go bad quickly if you leave it outside the fridge.",
+            "example_zh": "牛奶如果放在冰箱外面会很快变质。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1509-S3",
+        "part_of_speech": "n.",
+        "sense_type": "rare",
+        "definition_en": "an attempt or a turn to do something",
+        "definition_zh": "尝试；一试；轮到的机会",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Informal; common expression: have a go at something.",
+        "examples": [
+          {
+            "example_id": "G3500-1509-S3-E1",
+            "example_en": "I have never tried pottery before, but I would love to have a go.",
+            "example_zh": "我以前从没试过陶艺，但我很想试一试。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-1509-P1",
+        "phrase_en": "go on",
+        "definition_en": "to continue happening or keep doing something",
+        "definition_zh": "继续；发生；进行",
+        "example_en": "Please go on with your story; we are all listening closely.",
+        "example_zh": "请继续讲你的故事，我们都在认真听着。"
+      },
+      {
+        "phrase_id": "G3500-1509-P2",
+        "phrase_en": "go through",
+        "definition_en": "to experience a difficult period, or to examine something carefully",
+        "definition_zh": "经历（困难）；仔细检查",
+        "example_en": "Let us go through the checklist one last time before boarding.",
+        "example_zh": "登机前我们再最后检查一遍清单吧。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-2379",
+    "lemma_id": "LEM-pass",
+    "word": "pass",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "pæs",
+      "uk": "pɑːs"
+    },
+    "forms": {
+      "plural": "passes",
+      "third_person": "passes",
+      "past": "passed",
+      "past_participle": "passed",
+      "present_participle": "passing",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "passage",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "passenger",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "passerby",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A2",
+      "theme_tags": [
+        "daily_life",
+        "education",
+        "travel"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-2379-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to move past or beyond someone or something, or for time to go by",
+        "definition_zh": "经过；通过；（时间）流逝",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Both transitive and intransitive, e.g. pass a shop, three years passed.",
+        "examples": [
+          {
+            "example_id": "G3500-2379-S1-E1",
+            "example_en": "The crowd parted to let the truck pass.",
+            "example_zh": "人群分开让卡车通过。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2379-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to hand something to another person, or to succeed in an exam or test",
+        "definition_zh": "传递，递给；通过（考试）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common patterns: pass me the salt, pass the driving test.",
+        "examples": [
+          {
+            "example_id": "G3500-2379-S2-E1",
+            "example_en": "Could you pass me the dictionary on the top shelf?",
+            "example_zh": "你能把最上面那层书架上的词典递给我吗？"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2379-S3",
+        "part_of_speech": "n.",
+        "sense_type": "rare",
+        "definition_en": "a successful mark in an exam, or an official ticket allowing entry",
+        "definition_zh": "及格；通行证，入场证",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Countable noun; e.g. a boarding pass, a bus pass.",
+        "examples": [
+          {
+            "example_id": "G3500-2379-S3-E1",
+            "example_en": "You will need at least three passes to get onto the course.",
+            "example_zh": "你至少需要三门及格才能进入这门课程。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-2379-P1",
+        "phrase_en": "pass through",
+        "definition_en": "to travel across or move from one side of a place to the other",
+        "definition_zh": "穿过；经过",
+        "example_en": "The high-speed train passes through four tunnels on this route.",
+        "example_zh": "高铁在这条线路上要穿过四条隧道。"
+      },
+      {
+        "phrase_id": "G3500-2379-P2",
+        "phrase_en": "pass down",
+        "definition_en": "to hand knowledge, traditions, or objects from one generation to the next",
+        "definition_zh": "流传下来；代代相传",
+        "example_en": "This folk recipe has been passed down in our family for generations.",
+        "example_zh": "这道传统菜谱在我们家已经代代相传了好几代。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-2610",
+    "lemma_id": "LEM-pull",
+    "word": "pull",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "pʊl",
+      "uk": "pʊl"
+    },
+    "forms": {
+      "plural": "pulls",
+      "third_person": "pulls",
+      "past": "pulled",
+      "past_participle": "pulled",
+      "present_participle": "pulling",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "pullover",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A2",
+      "theme_tags": [
+        "daily_life",
+        "action",
+        "science"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-2610-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to hold onto something and move it toward yourself using physical force",
+        "definition_zh": "拉；拖；拽；拔",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Opposite of push; e.g. pull the door open, pull a suitcase.",
+        "examples": [
+          {
+            "example_id": "G3500-2610-S1-E1",
+            "example_en": "Please pull the heavy door toward you to open it.",
+            "example_zh": "请把这扇沉重的门朝自己这边拉开。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2610-S2",
+        "part_of_speech": "n.",
+        "sense_type": "rare",
+        "definition_en": "a physical force that draws objects toward something, such as gravity",
+        "definition_zh": "拉力；引力；吸引力",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocation: the pull of gravity.",
+        "examples": [
+          {
+            "example_id": "G3500-2610-S2-E1",
+            "example_en": "Ocean tides are largely caused by the pull of the moon.",
+            "example_zh": "海洋潮汐主要是由月球的引力引起的。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-2610-P1",
+        "phrase_en": "pull out",
+        "definition_en": "to withdraw from an agreement or activity, or for a vehicle to move away from the side of a road",
+        "definition_zh": "退出；撤离；驶出",
+        "example_en": "The injured runner had to pull out of the marathon at the last minute.",
+        "example_zh": "那名受伤的选手不得不在最后一刻退出马拉松比赛。"
+      },
+      {
+        "phrase_id": "G3500-2610-P2",
+        "phrase_en": "pull together",
+        "definition_en": "to work closely together as a team to achieve a shared goal",
+        "definition_zh": "齐心协力；团结合作",
+        "example_en": "The whole community pulled together to rebuild after the flood.",
+        "example_zh": "洪水过后，整个社区齐心协力展开重建。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-3424",
+    "lemma_id": "LEM-throw",
+    "word": "throw",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "θro",
+      "uk": "θrəʊ"
+    },
+    "forms": {
+      "plural": "throws",
+      "third_person": "throws",
+      "past": "threw",
+      "past_participle": "thrown",
+      "present_participle": "throwing",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "overthrow",
+        "part_of_speech": "v."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A2",
+      "theme_tags": [
+        "daily_life",
+        "action"
+      ],
+      "exam_tags": [
+        "gaokao_3500"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-3424-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to send an object through the air using a quick movement of your arm and hand",
+        "definition_zh": "投；掷；扔；抛",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Pattern: throw something to someone (to catch) vs throw something at someone (to hit).",
+        "examples": [
+          {
+            "example_id": "G3500-3424-S1-E1",
+            "example_en": "He threw the ball across the yard to his brother.",
+            "example_zh": "他把球穿过院子抛给了哥哥。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-3424-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to move someone or something suddenly and with force",
+        "definition_zh": "猛推；使猛然摔向",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Often used in the passive voice for sudden vehicle stops or accidents.",
+        "examples": [
+          {
+            "example_id": "G3500-3424-S2-E1",
+            "example_en": "The bus stopped suddenly and we were all thrown forward.",
+            "example_zh": "公共汽车猛地停住，我们都往前栽去。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-3424-P1",
+        "phrase_en": "throw away",
+        "definition_en": "to get rid of something you no longer want or need",
+        "definition_zh": "扔掉；丢弃；浪费",
+        "example_en": "Do not throw away glass bottles; put them in the recycling bin.",
+        "example_zh": "不要把玻璃瓶扔掉，把它们放进可回收垃圾桶里。"
+      },
+      {
+        "phrase_id": "G3500-3424-P2",
+        "phrase_en": "throw light on",
+        "definition_en": "to make a confusing problem or mystery easier to understand",
+        "definition_zh": "阐明；使……更清楚",
+        "example_en": "The newly found letters throw light on the writer's early life.",
+        "example_zh": "新发现的书信让人们更清楚地了解了这位作家的早期生活。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-2392",
+    "lemma_id": "LEM-pay",
+    "word": "pay",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "pe",
+      "uk": "peɪ"
+    },
+    "forms": {
+      "plural": null,
+      "third_person": "pays",
+      "past": "paid",
+      "past_participle": "paid",
+      "present_participle": "paying",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "payment",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "payable",
+        "part_of_speech": "adj."
+      },
+      {
+        "word": "repay",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "unpaid",
+        "part_of_speech": "adj."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "economics",
+        "daily_life",
+        "work"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-2392-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to give money in exchange for goods, services, or work done",
+        "definition_zh": "付钱；支付；给……报酬",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Patterns: pay for something, pay someone for something, pay by card.",
+        "examples": [
+          {
+            "example_id": "G3500-2392-S1-E1",
+            "example_en": "How would you like to pay for your groceries?",
+            "example_zh": "您想怎么支付这些日用品的费用？"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2392-S2",
+        "part_of_speech": "n.",
+        "sense_type": "core",
+        "definition_en": "the money that someone regularly earns for doing a job",
+        "definition_zh": "工资；薪水；报酬",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Uncountable noun; common collocations: equal pay, a pay rise, low pay.",
+        "examples": [
+          {
+            "example_id": "G3500-2392-S2-E1",
+            "example_en": "Workers asked for better working conditions and fair pay.",
+            "example_zh": "工人们要求改善工作条件并获得公平的报酬。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2392-S3",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to give attention, respect, or a visit to someone or something",
+        "definition_zh": "给予（注意、尊重）；进行（拜访）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Fixed collocations: pay attention to, pay a visit to, pay respect to.",
+        "examples": [
+          {
+            "example_id": "G3500-2392-S3-E1",
+            "example_en": "Please pay close attention to the safety instructions.",
+            "example_zh": "请密切注意安全须知。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-2392-P1",
+        "phrase_en": "pay off",
+        "definition_en": "to finish repaying a debt, or for hard effort to finally bring good results",
+        "definition_zh": "还清（债务）；（努力）得到回报",
+        "example_en": "All those months of daily practice finally paid off in the final match.",
+        "example_zh": "那几个月日复一日的练习终于在决赛中得到了回报。"
+      },
+      {
+        "phrase_id": "G3500-2392-P2",
+        "phrase_en": "pay attention to",
+        "definition_en": "to watch, listen to, or think about something carefully",
+        "definition_zh": "注意；留心",
+        "example_en": "You should pay more attention to pronunciation when practicing English.",
+        "example_zh": "练习英语时你应该多注意发音。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-1905",
+    "lemma_id": "LEM-leave",
+    "word": "leave",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "liv",
+      "uk": "liːv"
+    },
+    "forms": {
+      "plural": null,
+      "third_person": "leaves",
+      "past": "left",
+      "past_participle": "left",
+      "present_participle": "leaving",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "leftover",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "travel",
+        "work"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4",
+        "rare_meaning"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-1905-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to go away from a place or person",
+        "definition_zh": "离开；出发；离去",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Pattern: leave a place (depart from) vs leave for a place (head toward).",
+        "examples": [
+          {
+            "example_id": "G3500-1905-S1-E1",
+            "example_en": "My baby gets upset whenever I leave the room.",
+            "example_zh": "我一离开房间，宝宝就会不安。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1905-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to let something remain in a place or condition, or forget to take it with you",
+        "definition_zh": "留下；剩下；忘带；使处于",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Patterns: leave the door open, leave a message, leave your keys at home.",
+        "examples": [
+          {
+            "example_id": "G3500-1905-S2-E1",
+            "example_en": "Someone left the classroom lights on after the evening study session.",
+            "example_zh": "晚自习结束后有人忘了关教室的灯。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1905-S3",
+        "part_of_speech": "n.",
+        "sense_type": "rare",
+        "definition_en": "a period of officially allowed time away from work or duty",
+        "definition_zh": "休假；准假；假期",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Uncountable noun; common collocations: on sick leave, ask for leave.",
+        "examples": [
+          {
+            "example_id": "G3500-1905-S3-E1",
+            "example_en": "He is currently on sick leave for a week.",
+            "example_zh": "他目前请了一周病假。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-1905-P1",
+        "phrase_en": "leave for",
+        "definition_en": "to depart in order to travel to a destination",
+        "definition_zh": "动身去（某地）",
+        "example_en": "Our flight leaves for Chengdu early tomorrow morning.",
+        "example_zh": "我们明天一早乘航班动身去成都。"
+      },
+      {
+        "phrase_id": "G3500-1905-P2",
+        "phrase_en": "leave out",
+        "definition_en": "to fail to include someone or something",
+        "definition_zh": "漏掉；省去；冷落",
+        "example_en": "Make sure you do not leave out any important details in the report.",
+        "example_zh": "确保你在报告里不要漏掉任何重要细节。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-1100",
+    "lemma_id": "LEM-draw",
+    "word": "draw",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "drɔ",
+      "uk": "drɔː"
+    },
+    "forms": {
+      "plural": "draws",
+      "third_person": "draws",
+      "past": "drew",
+      "past_participle": "drawn",
+      "present_participle": "drawing",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "drawing",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "drawer",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "withdraw",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "drawback",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "culture_arts",
+        "action",
+        "daily_life"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4",
+        "rare_meaning"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-1100-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to make a picture or diagram using a pen, pencil, or chalk",
+        "definition_zh": "画；绘画；绘制",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Both transitive and intransitive, e.g. draw a map, draw well.",
+        "examples": [
+          {
+            "example_id": "G3500-1100-S1-E1",
+            "example_en": "Katie had drawn a cottage with a little stream running next to it.",
+            "example_zh": "凯蒂画了一间小茅舍，旁边流淌着一条小溪。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1100-S2",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to attract people, attention, or interest",
+        "definition_zh": "吸引；引起（注意）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: draw a crowd, draw attention, draw criticism.",
+        "examples": [
+          {
+            "example_id": "G3500-1100-S2-E1",
+            "example_en": "The lantern festival drew huge crowds.",
+            "example_zh": "灯会吸引了大批观众。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1100-S3",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to pull something gently, take money out of an account, or reach a conclusion",
+        "definition_zh": "拉（窗帘）；提取（金钱）；得出（结论）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: draw the curtains, draw money, draw a conclusion.",
+        "examples": [
+          {
+            "example_id": "G3500-1100-S3-E1",
+            "example_en": "It is too early to draw a final conclusion from a single experiment.",
+            "example_zh": "仅凭一次实验就得出最终结论还为时过早。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1100-S4",
+        "part_of_speech": "n.",
+        "sense_type": "rare",
+        "definition_en": "a game or competition that finishes with both sides having the same score",
+        "definition_zh": "平局；和局",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common expression: end in a draw.",
+        "examples": [
+          {
+            "example_id": "G3500-1100-S4-E1",
+            "example_en": "The exciting football match ended in a 2-2 draw.",
+            "example_zh": "这场精彩的足球赛以二比二平局收场。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-1100-P1",
+        "phrase_en": "draw lessons from",
+        "definition_en": "to learn useful guidance from past mistakes or experiences",
+        "definition_zh": "从……中吸取教训",
+        "example_en": "We should draw lessons from this failure and improve our design.",
+        "example_zh": "我们应该从这次失败中吸取教训并改进设计。"
+      },
+      {
+        "phrase_id": "G3500-1100-P2",
+        "phrase_en": "draw up",
+        "definition_en": "to prepare and write an official plan, list, or contract",
+        "definition_zh": "起草；拟定（计划、合同）",
+        "example_en": "The committee will draw up a new set of library rules next week.",
+        "example_zh": "委员会下周将拟定一套新的图书馆规则。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-1290",
+    "lemma_id": "LEM-fall",
+    "word": "fall",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "fɔl",
+      "uk": "fɔːl"
+    },
+    "forms": {
+      "plural": "falls",
+      "third_person": "falls",
+      "past": "fell",
+      "past_participle": "fallen",
+      "present_participle": "falling",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "fallen",
+        "part_of_speech": "adj."
+      },
+      {
+        "word": "rainfall",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "waterfall",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "nature",
+        "action",
+        "economics"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-1290-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to drop down toward the ground suddenly or by accident",
+        "definition_zh": "落下；跌倒；倒下",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Intransitive verb; irregular forms: fall - fell - fallen.",
+        "examples": [
+          {
+            "example_id": "G3500-1290-S1-E1",
+            "example_en": "The old tree was about to fall in the strong wind.",
+            "example_zh": "那棵老树在狂风中快要倒下了。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1290-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to decrease in amount, level, price, or temperature, or enter a new state",
+        "definition_zh": "下降；减少；进入（某种状态）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: temperatures fall, fall asleep, fall silent.",
+        "examples": [
+          {
+            "example_id": "G3500-1290-S2-E1",
+            "example_en": "Temperatures drop quickly and often fall below zero at night.",
+            "example_zh": "气温下降很快，夜间常常降到零度以下。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1290-S3",
+        "part_of_speech": "n.",
+        "sense_type": "core",
+        "definition_en": "the season between summer and winter (mainly US English)",
+        "definition_zh": "秋季；秋天（美式）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Equivalent to autumn in British English.",
+        "examples": [
+          {
+            "example_id": "G3500-1290-S3-E1",
+            "example_en": "The new college term begins in the fall.",
+            "example_zh": "新的大学学期将在秋季开始。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-1290-P1",
+        "phrase_en": "fall asleep",
+        "definition_en": "to begin sleeping",
+        "definition_zh": "入睡；睡着",
+        "example_en": "He was so exhausted that he fell asleep within five minutes.",
+        "example_zh": "他太累了，不到五分钟就睡着了。"
+      },
+      {
+        "phrase_id": "G3500-1290-P2",
+        "phrase_en": "fall behind",
+        "definition_en": "to fail to keep level with others in progress or speed",
+        "definition_zh": "落后；拖欠",
+        "example_en": "After missing a week of classes, she worked hard not to fall behind.",
+        "example_zh": "落下一周课后，她努力学习以免掉队。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-2941",
+    "lemma_id": "LEM-set",
+    "word": "set",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "sɛt",
+      "uk": "set"
+    },
+    "forms": {
+      "plural": "sets",
+      "third_person": "sets",
+      "past": "set",
+      "past_participle": "set",
+      "present_participle": "setting",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "setting",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "sunset",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "upset",
+        "part_of_speech": "adj."
+      },
+      {
+        "word": "reset",
+        "part_of_speech": "v."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A2",
+      "theme_tags": [
+        "daily_life",
+        "action",
+        "nature"
+      ],
+      "exam_tags": [
+        "gaokao_3500"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-2941-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to put something carefully in a place, or adjust a machine or goal to a desired level",
+        "definition_zh": "放置；设定；调整（闹钟、目标）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: set an alarm, set a goal, set the table, set an example.",
+        "examples": [
+          {
+            "example_id": "G3500-2941-S1-E1",
+            "example_en": "I set my alarm for six o'clock so I would not miss the train.",
+            "example_zh": "我把闹钟定在六点，以免错过火车。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2941-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "for the sun or moon to move down below the horizon, or to release someone into freedom",
+        "definition_zh": "（日、月）落下；释放（set free）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common expressions: the sun sets in the west, set a bird free.",
+        "examples": [
+          {
+            "example_id": "G3500-2941-S2-E1",
+            "example_en": "We watched the sun set slowly behind the distant hills.",
+            "example_zh": "我们看着太阳在远山后面缓缓落下。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2941-S3",
+        "part_of_speech": "n.",
+        "sense_type": "core",
+        "definition_en": "a group of similar things that belong together or are used together",
+        "definition_zh": "一套；一副；一组；设备",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: a chess set, a set of keys, a TV set.",
+        "examples": [
+          {
+            "example_id": "G3500-2941-S3-E1",
+            "example_en": "My grandfather gave me a wooden chess set for my birthday.",
+            "example_zh": "爷爷在我生日那天送了我一副木制国际象棋。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-2941-P1",
+        "phrase_en": "set up",
+        "definition_en": "to establish an organization, system, or piece of equipment ready for use",
+        "definition_zh": "建立；设立；搭建",
+        "example_en": "The volunteers set up three tents near the entrance of the park.",
+        "example_zh": "志愿者们在公园入口附近搭起了三顶帐篷。"
+      },
+      {
+        "phrase_id": "G3500-2941-P2",
+        "phrase_en": "set off",
+        "definition_en": "to begin a journey, or to cause an alarm or explosion to start",
+        "definition_zh": "出发，动身；触发（警报）",
+        "example_en": "They set off before sunrise to avoid the holiday traffic.",
+        "example_zh": "为了避开假日拥堵，他们日出前就出发了。"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-1962",
+    "lemma_id": "LEM-look",
+    "word": "look",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "lʊk",
+      "uk": "lʊk"
+    },
+    "forms": {
+      "plural": "looks",
+      "third_person": "looks",
+      "past": "looked",
+      "past_participle": "looked",
+      "present_participle": "looking",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "outlook",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "overlook",
+        "part_of_speech": "v."
+      },
+      {
+        "word": "onlooker",
+        "part_of_speech": "n."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action",
+        "emotion"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-1962-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to turn your eyes toward someone or something in order to see them",
+        "definition_zh": "看；瞧；注视",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Intransitive verb; usually followed by at + object.",
+        "examples": [
+          {
+            "example_id": "G3500-1962-S1-E1",
+            "example_en": "We sneaked out while Jessie's mom was not looking.",
+            "example_zh": "我们趁杰茜的妈妈没注意，偷偷溜了出去。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1962-S2",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to seem or appear to have a particular quality or feeling",
+        "definition_zh": "看起来；显得",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Linking verb followed by an adjective (look tired) or like + noun (look like rain).",
+        "examples": [
+          {
+            "example_id": "G3500-1962-S2-E1",
+            "example_en": "You look much happier after a good night's sleep.",
+            "example_zh": "睡了个好觉之后，你看起来开心多了。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-1962-S3",
+        "part_of_speech": "n.",
+        "sense_type": "core",
+        "definition_en": "an act of directing your eyes at something, or the expression on someone's face",
+        "definition_zh": "看，瞧；神情；外表",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common expressions: have a look at, a surprised look on one's face.",
+        "examples": [
+          {
+            "example_id": "G3500-1962-S3-E1",
+            "example_en": "Could you take a quick look at my essay before I hand it in?",
+            "example_zh": "在我交作文之前，你能快速帮我看一眼吗？"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-1962-P1",
+        "phrase_en": "look forward to",
+        "definition_en": "to feel excited and pleased about something that is going to happen",
+        "definition_zh": "期待；盼望",
+        "example_en": "We are looking forward to visiting our grandparents during the spring break.",
+        "example_zh": "我们正期待着春假期间去看望祖父母。"
+      },
+      {
+        "phrase_id": "G3500-1962-P2",
+        "phrase_en": "look after",
+        "definition_en": "to take care of someone or keep something in good condition",
+        "definition_zh": "照顾；照料",
+        "example_en": "Could you look after my plants while I travel next week?",
+        "example_zh": "我下周出差时你能帮我照看一下盆栽吗？"
+      }
+    ]
+  },
+  {
+    "word_id": "G3500-2830",
+    "lemma_id": "LEM-run",
+    "word": "run",
+    "entry_type": "word",
+    "spelling_variants": [],
+    "phonetics": {
+      "us": "rʌn",
+      "uk": "rʌn"
+    },
+    "forms": {
+      "plural": "runs",
+      "third_person": "runs",
+      "past": "ran",
+      "past_participle": "run",
+      "present_participle": "running",
+      "comparative": null,
+      "superlative": null
+    },
+    "word_family": [
+      {
+        "word": "runner",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "runway",
+        "part_of_speech": "n."
+      },
+      {
+        "word": "outrun",
+        "part_of_speech": "v."
+      }
+    ],
+    "tags": {
+      "frequency_band": 1,
+      "cefr_level": "A1",
+      "theme_tags": [
+        "daily_life",
+        "action",
+        "work",
+        "society"
+      ],
+      "exam_tags": [
+        "gaokao_3500",
+        "cet4",
+        "rare_meaning"
+      ],
+      "textbook_unit": []
+    },
+    "source": "syllabus",
+    "senses": [
+      {
+        "sense_id": "G3500-2830-S1",
+        "part_of_speech": "v.",
+        "sense_type": "core",
+        "definition_en": "to move quickly on foot so that both feet leave the ground at each step",
+        "definition_zh": "跑；奔跑；跑步",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Intransitive verb; irregular forms: run - ran - run.",
+        "examples": [
+          {
+            "example_id": "G3500-2830-S1-E1",
+            "example_en": "He runs five kilometers in the park every morning.",
+            "example_zh": "他每天早晨都在公园里跑五公里。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2830-S2",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to manage, control, or organize a business, shop, or activity",
+        "definition_zh": "经营；管理；开办",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Transitive verb; e.g. run a company, run a restaurant, run a bookstore.",
+        "examples": [
+          {
+            "example_id": "G3500-2830-S2-E1",
+            "example_en": "She helps run a neighborhood bookstore.",
+            "example_zh": "她帮忙经营一家社区书店。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2830-S3",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "for a machine, program, or transport service to operate, or for a color to spread in water",
+        "definition_zh": "运行，运转；行驶；（颜色）褪色，晕染",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: the engine runs smoothly, trains run every ten minutes.",
+        "examples": [
+          {
+            "example_id": "G3500-2830-S3-E1",
+            "example_en": "Shuttle buses run between the campus and the subway station every ten minutes.",
+            "example_zh": "校园和地铁站之间的接驳巴士每十分钟一班。"
+          }
+        ]
+      },
+      {
+        "sense_id": "G3500-2830-S4",
+        "part_of_speech": "v.",
+        "sense_type": "rare",
+        "definition_en": "to try to be elected to a political post, or to publish an article or story",
+        "definition_zh": "竞选；刊登（报道、文章）",
+        "not_definable_in_en": false,
+        "no_en_def_reason": null,
+        "usage_note": "Common collocations: run for president, run a story in the newspaper.",
+        "examples": [
+          {
+            "example_id": "G3500-2830-S4-E1",
+            "example_en": "She decided to run for student council president this semester.",
+            "example_zh": "她决定这学期竞选学生会主席。"
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "G3500-2830-P1",
+        "phrase_en": "in the long run",
+        "definition_en": "over a long period of time in the future; eventually",
+        "definition_zh": "从长远来看；终究",
+        "example_en": "Investing in regular exercise saves medical costs in the long run.",
+        "example_zh": "从长远来看，坚持规律锻炼能节省医疗开销。"
+      },
+      {
+        "phrase_id": "G3500-2830-P2",
+        "phrase_en": "run out of",
+        "definition_en": "to use up all of a supply so that none is left",
+        "definition_zh": "用完；耗尽",
+        "example_en": "We ran out of printing paper halfway through the handouts.",
+        "example_zh": "讲义刚印到一半，我们的打印纸就用完了。"
+      }
+    ]
+  }
+]
